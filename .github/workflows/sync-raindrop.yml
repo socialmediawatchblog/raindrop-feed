@@ -14,13 +14,31 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v4
 
-      - name: Fetch Raindrop Data
+      - name: Fetch Raindrop Data (max. 150 Items)
         env:
           RAINDROP_TOKEN: ${{ secrets.RAINDROP_TOKEN }}
         run: |
-          curl -H "Authorization: Bearer $RAINDROP_TOKEN" \
-               "https://api.raindrop.io/rest/v1/raindrops/74164268?perpage=300" \
-               -o data.json
+          BASE_URL="https://api.raindrop.io/rest/v1/raindrops/74164268?perpage=50"
+
+          curl -s -f -H "Authorization: Bearer $RAINDROP_TOKEN" "${BASE_URL}&page=0" -o page0.json
+          curl -s -f -H "Authorization: Bearer $RAINDROP_TOKEN" "${BASE_URL}&page=1" -o page1.json
+          curl -s -f -H "Authorization: Bearer $RAINDROP_TOKEN" "${BASE_URL}&page=2" -o page2.json
+
+          jq -s '{
+            items: [
+              .[].items[]? | {
+                title,
+                link,
+                excerpt,
+                note,
+                domain,
+                created,
+                tags
+              }
+            ]
+          }' page0.json page1.json page2.json > data.json
+
+          rm -f page0.json page1.json page2.json
 
       - name: Commit and Push
         run: |
