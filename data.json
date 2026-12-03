@@ -7,7 +7,10 @@
       "note": "",
       "domain": "bsky.app",
       "created": "2026-12-02T18:32:46.421Z",
-      "tags": []
+      "tags": [
+        "KI",
+        "Gesellschaft"
+      ]
     },
     {
       "title": "'Slopaganda' named Oxford word of the year 2026",
@@ -16,13 +19,16 @@
       "note": "",
       "domain": "bbc.com",
       "created": "2026-12-02T18:32:40.154Z",
-      "tags": []
+      "tags": [
+        "KI",
+        "Gesellschaft"
+      ]
     },
     {
       "title": "KI im Journalismus: 7 Thesen aus der Chefredaktion der Rheinischen Post | Franziska Bluhm – Strategien für das digitale Zeitalter",
       "link": "https://franziskabluhm.de/magazin/ki-im-journalismus-7-thesen-aus-der-chefredaktion-der-rheinischen-post/",
       "excerpt": "Fit fürs digitale Zeitalter? Franziska Bluhm bietet Ihnen die Leistungen, die Sie brauchen: Beratung, Coaching, Workshop, Training, Vortrag. Vor Ort oder digital.",
-      "note": "Super spannend.",
+      "note": "",
       "domain": "franziskabluhm.de",
       "created": "2026-12-02T08:20:33.310Z",
       "tags": [
@@ -37,7 +43,10 @@
       "note": "",
       "domain": "niemanlab.org",
       "created": "2026-12-02T07:12:26.001Z",
-      "tags": []
+      "tags": [
+        "Newsletter",
+        "Medienwandel"
+      ]
     },
     {
       "title": "Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone",
@@ -46,7 +55,11 @@
       "note": "",
       "domain": "bloomberg.com",
       "created": "2026-12-02T07:08:33.398Z",
-      "tags": []
+      "tags": [
+        "Meta",
+        "KI",
+        "Agenten"
+      ]
     },
     {
       "title": "OpenAIs Nonprofit Becomes Largest U.S. Charity With $167 Billion",
@@ -55,7 +68,9 @@
       "note": "",
       "domain": "nytimes.com",
       "created": "2026-12-02T01:45:00.000Z",
-      "tags": []
+      "tags": [
+        "OpenAI"
+      ]
     },
     {
       "title": "Meta announces twelfth new app of 2026",
@@ -64,7 +79,9 @@
       "note": "",
       "domain": "socialmediatoday.com",
       "created": "2026-12-01T23:38:00.000Z",
-      "tags": []
+      "tags": [
+        "Meta"
+      ]
     },
     {
       "title": "You can now use Claude by talking to your Apple Watch",
