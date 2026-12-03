@@ -14,7 +14,7 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v4
 
-      - name: Fetch Raindrop Data (max. 150 Items)
+      - name: Fetch and Clean Raindrop Data (max. 150 Items)
         env:
           RAINDROP_TOKEN: ${{ secrets.RAINDROP_TOKEN }}
         run: |
@@ -25,17 +25,25 @@ jobs:
           curl -s -f -H "Authorization: Bearer $RAINDROP_TOKEN" "${BASE_URL}&page=2" -o page2.json
 
           jq -s '{
-            items: [
-              .[].items[]? | {
-                title,
-                link,
-                excerpt,
-                note,
-                domain,
-                created,
-                tags
-              }
-            ]
+            items: (
+              [ .[].items[]? | select(.removed != true and .link != null) ]
+              | unique_by(.link)
+              | sort_by(.created)
+              | reverse
+              | map(
+                  (.title // "") as $t
+                  | ((.excerpt // "") | gsub("\\s*https?://ift\\.tt/\\S+"; "") | gsub("^\\s+|\\s+$"; "")) as $clean_excerpt
+                  | {
+                      title: $t,
+                      link,
+                      excerpt: (if ($clean_excerpt | ascii_downcase) == ($t | ascii_downcase) then "" else $clean_excerpt end),
+                      note: (.note // ""),
+                      domain: (.domain // ""),
+                      created: (.created // ""),
+                      tags: (.tags // [])
+                    }
+                )
+            )
           }' page0.json page1.json page2.json > data.json
 
           rm -f page0.json page1.json page2.json
