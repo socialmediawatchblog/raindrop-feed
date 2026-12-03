@@ -2,7 +2,7 @@ name: Sync Raindrop Data
 
 on:
   schedule:
-    - cron: '*/30 * * * *' # Läuft automatisch alle 30 Minuten
+    - cron: '*/5 * * * *' # Läuft alle 5 Minuten
   workflow_dispatch: # Erlaubt manuelles Starten per Klick
 
 jobs:
