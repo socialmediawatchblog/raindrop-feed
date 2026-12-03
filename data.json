@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
+      "link": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
+      "excerpt": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
+      "note": "",
+      "domain": "tagesschau.de",
+      "created": "2026-12-03T14:46:56.361Z",
+      "tags": []
+    },
+    {
+      "title": "10 Jahre Medienwandel: Meine 99 Thesen im Realitäts-Check",
+      "link": "https://www.socialmediawatchblog.de/10-jahre-medienwandel-was-aus-meinen-99-thesen-von-2016-geworden-ist/",
+      "excerpt": "Vor einer Dekade habe ich versucht, die Zukunft von Journalismus und Social Media vorherzusagen. Der Abgleich mit aktuellen Daten wie dem Digital News Report 2026 zeigt: Bei der Plattform-Ökonomie lag ich richtig, bei der Macht der Messenger komplett daneben. Plus: Zehn Thesen für 2027.",
+      "note": "",
+      "domain": "socialmediawatchblog.de",
+      "created": "2026-12-03T13:23:32.343Z",
+      "tags": []
+    },
+    {
+      "title": "Illegale Inhalte auf Social Media: Meta lenkt ein – Experten fordern stärkere Regulierung von Tiktok und Co.",
+      "link": "https://correctiv.org/aktuelles/kuenstliche-intelligenz/2026/12/02/illegale-inhalte-auf-social-media-meta-lenkt-ein-experten-fordern-staerkere-regulierung-von-tiktok-und-co/",
+      "excerpt": "Auf Druck der EU-Kommission erleichtert Meta es Nutzern, illegale Inhalte auf Facebook und Instagram zu melden. Die gleichen Probleme bestehen aber auch auf anderen Plattformen.",
+      "note": "",
+      "domain": "correctiv.org",
+      "created": "2026-12-03T10:58:44.425Z",
+      "tags": [
+        "Meta",
+        "Regulierung"
+      ]
+    },
+    {
       "title": "Roland Meyer (@bildoperationen.bsky.social)",
       "link": "https://bsky.app/profile/bildoperationen.bsky.social/post/3n3og4ork5k2j",
       "excerpt": "Oxford has named #Slopaganda the word of the year 2026. In my view, however, slopaganda is more than «low-quality propaganda produced using generative artificial intelligence and widely distributed online», as Oxford defines it. \n7 Theses on Slopaganda, a thread\nhttps://www.bbc.com/news/articles/c6rrgeevnw8lo",
@@ -1314,42 +1344,6 @@
       "note": "",
       "domain": "nytimes.com",
       "created": "2026-11-16T10:01:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Substack allows publishers to use customised themes",
-      "link": "https://pressgazette.co.uk/newsletters/substack-allows-publishers-to-use-customised-themes/",
-      "excerpt": "",
-      "note": "",
-      "domain": "pressgazette.co.uk",
-      "created": "2026-11-16T09:20:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "AI DJs Completely Kill My Groove",
-      "link": "https://www.wired.com/story/ai-djs-completely-kill-my-groove/",
-      "excerpt": "",
-      "note": "",
-      "domain": "wired.com",
-      "created": "2026-11-15T12:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Were not trying to be TwitchTok: Twitch adds new short-form video feature",
-      "link": "https://digiday.com/media/were-not-trying-to-be-twitchtok-twitch-adds-new-short-form-video-feature/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "excerpt": "‘We’re not trying to be TwitchTok’: Twitch adds new short-form video feature",
-      "note": "",
-      "domain": "digiday.com",
-      "created": "2026-11-13T19:15:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Meta discussed attacking Jonathan Haidt now even his haters are annoyed",
-      "link": "https://www.theverge.com/policy/1032645/jonathan-haidt-critics-response-meta",
-      "excerpt": "Meta discussed attacking Jonathan Haidt — now even his haters are annoyed",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-13T14:30:00.000Z",
       "tags": []
     }
   ]
