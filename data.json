@@ -1,13 +1,124 @@
 {
   "items": [
     {
+      "title": "Silicon Valley is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "excerpt": "Maybe his leather jacket was doing the thinking all along.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-03T23:15:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Jensen Huangs Story Keeps Changing",
+      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "excerpt": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "note": "",
+      "domain": "wired.com",
+      "created": "2026-12-03T22:13:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "9 big moments from Jensen Huangs hearing",
+      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "excerpt": "Lawmakers grilled Nvidia CEO Jensen Huang about his affair with former Megaspeed executive Alice Huang and AI chip smuggling concerns.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-03T21:47:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Jensen Huangs I Dont Recall Testimony",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "excerpt": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
+      "note": "",
+      "domain": "wired.com",
+      "created": "2026-12-03T21:35:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "The rest is chat: how we became obsessed with watching people talk",
+      "link": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk",
+      "excerpt": "Why have our media diets become so dominated by videos of people with microphones sitting in armchairs explaining things to each other?",
+      "note": "",
+      "domain": "theguardian.com",
+      "created": "2026-12-03T20:37:02.698Z",
+      "tags": [
+        "Medienwandel"
+      ]
+    },
+    {
+      "title": "LinkedIn still has a ton of AI posts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "excerpt": "A Bloomberg report says almost half of posts published on LinkedIn were flagged as AI-generated even after LinkedIn said it would crack down on AI slop.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-03T17:30:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Sexualisierte Deepfakes: Was die EU jetzt verbietet",
+      "link": "https://www.mimikama.org/sexualisierte-deepfakes-eu-verbot/",
+      "excerpt": "Was das EU-Verbot für sexualisierte Deepfakes seit 2. Dezember 2026 bedeutet, welche Strafen Deutschland plant und wo Betroffene Hilfe finden.",
+      "note": "",
+      "domain": "mimikama.org",
+      "created": "2026-12-03T15:26:52.645Z",
+      "tags": [
+        "Regulierung"
+      ]
+    },
+    {
+      "title": "Impressions fell 48% on TikTok in 2026. It still beat out every other platform. - Tubefilter",
+      "link": "https://www.tubefilter.com/2026/12/02/impressions-fell-48-on-tiktok-in-2026-it-still-beat-out-every-other-platform/",
+      "excerpt": "Both impressions and interactions dropped sharply on TikTok this year—but it still beat out every other platform on both fronts.  That insight comes from",
+      "note": "",
+      "domain": "tubefilter.com",
+      "created": "2026-12-03T15:26:43.514Z",
+      "tags": [
+        "Medienwandel",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "The Spaces Public Beta is Now Live - AT Protocol",
+      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "excerpt": "The biggest expansion of the AT Protocol since inception is now ready for a new generation apps.",
+      "note": "",
+      "domain": "atproto.com",
+      "created": "2026-12-03T15:26:26.572Z",
+      "tags": [
+        "At Protocol"
+      ]
+    },
+    {
+      "title": "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+      "link": "https://netzpolitik.org/2026/im-interesse-der-wirtschaft-bundesregierung-will-laender-beim-datenschutz-entmachten/",
+      "excerpt": "Wir veröffentlichen das Eckpunktepapier der Bundesregierung zur Reform der Datenschutzaufsicht. Während die Landesdatenschützer:innen die Aufsicht über die Wirtschaft verlieren sollen, wird der Bundesbeauftragte zur Mega-Behörde ausgebaut. Eine Zustimmung des Bundesrates, der längst andere Pläne beschlossen hat, will Schwarz-Rot offenbar nicht einholen.",
+      "note": "",
+      "domain": "netzpolitik.org",
+      "created": "2026-12-03T15:03:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+      "excerpt": "The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence.",
+      "note": "",
+      "domain": "nytimes.com",
+      "created": "2026-12-03T14:53:00.000Z",
+      "tags": []
+    },
+    {
       "title": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
       "link": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
       "excerpt": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
       "note": "",
       "domain": "tagesschau.de",
-      "created": "2026-12-03T14:46:56.361Z",
-      "tags": []
+      "created": "2026-12-03T14:46:55.850Z",
+      "tags": [
+        "Regulierung",
+        "Meta"
+      ]
     },
     {
       "title": "10 Jahre Medienwandel: Meine 99 Thesen im Realitäts-Check",
@@ -16,6 +127,26 @@
       "note": "",
       "domain": "socialmediawatchblog.de",
       "created": "2026-12-03T13:23:32.343Z",
+      "tags": [
+        "Medienwandel"
+      ]
+    },
+    {
+      "title": "Amazon Anthropic Google and Others Urge Encryption Updates Over AI Concerns",
+      "link": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+      "excerpt": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
+      "note": "",
+      "domain": "nytimes.com",
+      "created": "2026-12-03T12:23:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+      "link": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+      "excerpt": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
+      "note": "",
+      "domain": "nytimes.com",
+      "created": "2026-12-03T11:12:00.000Z",
       "tags": []
     },
     {
@@ -29,6 +160,24 @@
         "Meta",
         "Regulierung"
       ]
+    },
+    {
+      "title": "An AI-generated internet is boring actually",
+      "link": "https://www.garbageday.email/p/an-ai-generated-internet-is-boring-actually",
+      "excerpt": "Read to the end for a very cute and nice video",
+      "note": "",
+      "domain": "garbageday.email",
+      "created": "2026-12-02T20:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "excerpt": "Google is rolling out its Gemini 4 Live model, which it says can respond three times faster than the previous generation.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-02T19:01:00.000Z",
+      "tags": []
     },
     {
       "title": "Roland Meyer (@bildoperationen.bsky.social)",
@@ -53,6 +202,60 @@
         "KI",
         "Gesellschaft"
       ]
+    },
+    {
+      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+      "link": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+      "excerpt": "Mastodon is rolling out its big 5.0 update, which introduces a visual refresh and a pop-out composer.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-02T17:42:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Instagram bans unlabeled realistic AI content from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "excerpt": "Meta expands AI labeling requirements to photorealistic images, alongside blocking “unlabeled realistic AI content” from Instagram recommendations.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-02T16:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "My Apple Watch Recorded Other Peoples Conversations",
+      "link": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
+      "excerpt": "The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.",
+      "note": "",
+      "domain": "404media.co",
+      "created": "2026-12-02T15:47:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "With the New Apple Watch Everyone Will Record What Everyone Says All of the Time",
+      "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+      "excerpt": "With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t even a part of.",
+      "note": "",
+      "domain": "404media.co",
+      "created": "2026-12-02T13:51:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Nudifier-Verbot: Wie die EU sexualisierte Deepfakes eindämmen will",
+      "link": "https://netzpolitik.org/2026/nudifier-verbot-wie-die-eu-sexualisierte-deepfakes-eindaemmen-will/",
+      "excerpt": "Software, die Menschen mit ein paar Klicks nackt erscheinen lässt: Ab heute sind Generatoren für solche nicht-einvernehmliche Deepfakes in der EU verboten. Doch wer soll das Verbot durchsetzen und wie groß sind die Chancen auf Erfolg? Die wichtigsten Fragen und Antworten.",
+      "note": "",
+      "domain": "netzpolitik.org",
+      "created": "2026-12-02T13:14:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search Discover and AI Mode",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "excerpt": "Google is rolling out Search updates that surface more of your preferred websites and help publishers see how often they’re appearing in AI Search results.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-02T12:27:00.000Z",
+      "tags": []
     },
     {
       "title": "KI im Journalismus: 7 Thesen aus der Chefredaktion der Rheinischen Post | Franziska Bluhm – Strategien für das digitale Zeitalter",
@@ -1173,177 +1376,6 @@
       "note": "",
       "domain": "techcrunch.com",
       "created": "2026-11-18T22:11:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Meta brings its updated Creator Dashboard to the web",
-      "link": "https://www.socialmediatoday.com/news/meta-brings-its-updated-creator-dashboard-to-the-web/875143/",
-      "excerpt": "",
-      "note": "",
-      "domain": "socialmediatoday.com",
-      "created": "2026-11-18T22:09:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "A.I. Has Changed How We Talk. Here Are the Words You Need to Know.",
-      "link": "https://www.nytimes.com/2026/11/18/science/ai-artificial-intelligence-terminology-glossary.html",
-      "excerpt": "",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-11-18T21:24:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
-      "link": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-18T19:56:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "The GTA 6 Work Blackout Is Here",
-      "link": "https://www.wired.com/story/13-years-of-anticipation-deserves-a-day-off-the-gta-vi-work-blackout-is-here/",
-      "excerpt": "The ‘GTA 6’ Work Blackout Is Here",
-      "note": "",
-      "domain": "wired.com",
-      "created": "2026-11-18T19:34:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Instagram now lets you edit your stories after you post them",
-      "link": "https://www.theverge.com/tech/1036941/instagram-now-lets-you-edit-your-stories-after-you-post-them",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-18T19:29:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Project Gryffindor: Meta's plan to get more school kids using Instagram",
-      "link": "https://www.npr.org/2026/11/18/nx-s1-6037808/meta-instagram-schools-teens-safety",
-      "excerpt": "Meta said it launched its \"school partnership program\" to keep teens safe, but internal documents tell a different story.",
-      "note": "",
-      "domain": "npr.org",
-      "created": "2026-11-18T18:27:23.529Z",
-      "tags": []
-    },
-    {
-      "title": "Googles AI feature in Search gets its own incognito mode",
-      "link": "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode/",
-      "excerpt": "Google’s AI feature in Search gets its own incognito mode",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-18T18:04:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Broken World",
-      "link": "https://www.404media.co/broken-world/",
-      "excerpt": "",
-      "note": "",
-      "domain": "404media.co",
-      "created": "2026-11-18T15:50:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Google to keep Gemini chats for 2 months up from 72 hours even with history off",
-      "link": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-      "excerpt": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-17T18:48:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Meta Is Testing Direct, A Standalone Messaging App For Instagram",
-      "link": "https://www.engadget.com/2318452/meta-is-testing-direct-a-standalone-messaging-app-for-instagram/",
-      "excerpt": "Meta's new DM app for Instagram is only available in Turkey and Thailand, for now.",
-      "note": "",
-      "domain": "engadget.com",
-      "created": "2026-11-17T06:20:51.003Z",
-      "tags": []
-    },
-    {
-      "title": "Introducing Direct: An App Just for Messaging",
-      "link": "https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/",
-      "excerpt": "",
-      "note": "",
-      "domain": "about.fb.com",
-      "created": "2026-11-17T01:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Madison Huang Jensen Huangs Daughter Became a Powerful Force at Nvidia",
-      "link": "https://www.nytimes.com/2026/11/16/technology/nvidia-jensen-madison-huang.html",
-      "excerpt": "Madison Huang, Jensen Huang’s Daughter, Became a Powerful Force at Nvidia",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-11-16T23:29:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Tech leaders are convinced that Jensen Huangs exit was a plot against him",
-      "link": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-      "excerpt": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-16T23:17:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Global Digital Trends 2027 | Meltwater",
-      "link": "https://www.meltwater.com/en/global-digital-trends?_sp=0b73a163-88bd-497c-9c6e-3164033cd96f.1794867424559&utm_source=paid-3rd-party&utm_medium=social-media-today&utm_campaign=global-en-content-syndication-social_media_today_sponsored_article_2026_11-2026-11&utm_content=content-download",
-      "excerpt": "Explore the 2027 Global Digital Report for the latest data on internet use, social media, AI, ecommerce, search, and digital advertising worldwide.",
-      "note": "",
-      "domain": "meltwater.com",
-      "created": "2026-11-16T22:17:22.286Z",
-      "tags": []
-    },
-    {
-      "title": "X tests adding professional histories to user profiles",
-      "link": "https://www.socialmediatoday.com/news/x-tests-adding-professional-histories-to-user-profiles/874827/",
-      "excerpt": "",
-      "note": "",
-      "domain": "socialmediatoday.com",
-      "created": "2026-11-16T22:03:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Instagram adds Amazon affiliate links",
-      "link": "https://www.socialmediatoday.com/news/instagram-adds-amazon-affiliate-links/874817/",
-      "excerpt": "",
-      "note": "",
-      "domain": "socialmediatoday.com",
-      "created": "2026-11-16T21:12:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Instagram Is Bringing Amazon Affiliate Links Directly to Reels and Posts",
-      "link": "https://www.wired.com/story/instagram-is-bringing-amazon-affiliate-links-directly-to-reels-and-posts/",
-      "excerpt": "",
-      "note": "",
-      "domain": "wired.com",
-      "created": "2026-11-16T17:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "In Search of the Deep Life",
-      "link": "https://calnewport.com/in-search-of-the-deep-life/",
-      "excerpt": "",
-      "note": "",
-      "domain": "calnewport.com",
-      "created": "2026-11-16T11:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Apple Was Late to the Video Podcast Boom. Now Its Trying to Catch Up.",
-      "link": "https://www.nytimes.com/2026/11/16/business/media/apple-tv-podcasts-youtube.html",
-      "excerpt": "Apple Was Late to the Video Podcast Boom. Now It’s Trying to Catch Up.",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-11-16T10:01:00.000Z",
       "tags": []
     }
   ]
