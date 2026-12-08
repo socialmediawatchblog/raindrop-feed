@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "title": "Meta Muse: Urlaub buchen und Klamotten shoppen? Macht jetzt mein KI-Agent",
+      "link": "https://www.zeit.de/digital/internet/2026-12/meta-muse-ki-agent-deutschland-usa?zeit_share=zeit_app_ios",
+      "excerpt": "Metas KI-Agent Muse startet in Deutschland. In den USA ist er ein Erfolg. Und beim ersten Test ist selbst unser eigentlich KI-skeptischer Autor angetan.",
+      "note": "",
+      "domain": "zeit.de",
+      "created": "2026-12-07T15:33:08.184Z",
+      "tags": []
+    },
+    {
+      "title": "The New York Times is buying Letterboxd for $330 million",
+      "link": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+      "excerpt": "The New York Times is acquiring Letterboxd for $330 million. Under the deal, Letterboxd will remain free for everyone to use.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-07T13:38:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "KI &amp; Kryptografie: Mögliche Verschlüsselungskrise was Nutzer jetzt tun sollten",
+      "link": "https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/",
+      "excerpt": "Seit Tagen ist davon die Rede, dass Verschlüsselung bald unsicher wird. Zwei Kryptografie-Expert:innen von der US-Bürgerrechtsorganisation EFF haben aufgeschrieben, was das für Nutzer:innen bedeutet und was die jetzt tun können. Wir haben den Beitrag für Euch übersetzt.",
+      "note": "",
+      "domain": "netzpolitik.org",
+      "created": "2026-12-07T12:09:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Encryption and AI Elliptic-Curve Cryptography NSA Nationalization",
+      "link": "https://stratechery.com/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IkxzanFRcEhoMUJUdmU0djJQUUVuejIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8_cD0yMTU3NCJdfSwiZXhwIjoxNzk5MjMzNDEyLCJpYXQiOjE3OTY2NDE0MTIsImlzcyI6Imh0dHBzOi8vYXBwLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIHBvZGNhc3QgcnNzIiwic3ViIjoiMjEwZDM1N2EtMTQ2NS00NjhkLWExYTUtZjg3ZjBiYmQ4Yzc1IiwidXNlIjoiYWNjZXNzIn0.a1MWrBf6evV2ks-MmUb7X3waae_l0wujVinV2jjnreW1X5-QuKuOcCkVDaNxPE3AlDO2BpV8EAsLQkpOcVN-Og&p=21574",
+      "excerpt": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA’s privileged position is fundamentally changing.",
+      "note": "",
+      "domain": "stratechery.com",
+      "created": "2026-12-07T11:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "excerpt": "The $400 million TikTok settlement over accusations of violating childrens’ privacy was used to fund Trump’s arch and ballroom projects.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-07T01:05:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "excerpt": "Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’ with an App Store for AI agents.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-06T19:11:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Yo one of the most pointless apps ever is back",
+      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "excerpt": "The social app that let you say ‘yo’ to your friends, and nothing else, has returned.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-05T20:55:00.000Z",
+      "tags": []
+    },
+    {
       "title": "Yo is back to remind us of a time when the internet was fun",
       "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
       "excerpt": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
@@ -1313,69 +1376,6 @@
       "note": "",
       "domain": "socialmediatoday.com",
       "created": "2026-11-22T22:22:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Can Anthropic afford to put safety first?",
-      "link": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-21T15:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "The Manosphere Isnt Ready for Brothercore",
-      "link": "https://www.wired.com/story/hey-brother-house-manosphere-content/",
-      "excerpt": "The Manosphere Isn’t Ready for Brothercore",
-      "note": "",
-      "domain": "wired.com",
-      "created": "2026-11-21T10:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "YouTube is reportedly preparing to settle social media addiction claims for $3 billion",
-      "link": "https://www.theverge.com/streaming/1039096/youtube-social-media-addiction-school-districts-settlement",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-20T20:43:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "The week everything fell apart",
-      "link": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-20T14:06:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-20T12:30:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Google is putting AI chats right on the homepage",
-      "link": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-19T20:05:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Anthropic-Börsengang stellt erneut die digitale Machtfrage",
-      "link": "https://digitalrechte.de/news/anthropic-boersengang-stellt-erneut-die-digitale-machtfrage",
-      "excerpt": "",
-      "note": "",
-      "domain": "digitalrechte.de",
-      "created": "2026-11-19T11:33:00.000Z",
       "tags": []
     }
   ]
