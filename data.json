@@ -1,13 +1,75 @@
 {
   "items": [
     {
+      "title": "Google’s new Nano Banana 3 could be a Photoshop killer",
+      "link": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+      "excerpt": "Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.",
+      "note": "",
+      "domain": "zdnet.com",
+      "created": "2026-12-08T18:14:52.688Z",
+      "tags": [
+        "Google",
+        "KI"
+      ]
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic | TechCrunch",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "excerpt": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-08T18:13:57.214Z",
+      "tags": [
+        "Medienwandel"
+      ]
+    },
+    {
+      "title": "Smart policy decisions made now will drive the creator economy to new heights in the future",
+      "link": "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/",
+      "excerpt": "YouTube contributed $60B to the U.S. GDP in 2025. Read Neal’s op-ed on why Congress must update tax policies to support the creator economy today.",
+      "note": "",
+      "domain": "blog.youtube",
+      "created": "2026-12-08T16:27:31.868Z",
+      "tags": [
+        "Creator Economy",
+        "Medienwandel",
+        "YouTube"
+      ]
+    },
+    {
+      "title": "100 KI-Hacks für Claude, ChatGPT und CoPilot",
+      "link": "https://texthacks.substack.com/p/100-ki-hacks-gegen-mittelmaigkeit",
+      "excerpt": "So schreibst du Texte mit KI ohne KI Slop",
+      "note": "",
+      "domain": "texthacks.substack.com",
+      "created": "2026-12-08T16:22:28.425Z",
+      "tags": [
+        "KI"
+      ]
+    },
+    {
+      "title": "Deutschsprachige Podcasts 2026: Anzahl, Neustarts und wie viele verstummen",
+      "link": "https://horbuchvergleich.de/podcast-friedhof/",
+      "excerpt": "123.697 deutschsprachige Podcast-Feeds, davon 100.340 mit mind. drei Folgen – nur 40.964 noch aktiv. 12.170 Neustarts 2026. Daten, Grafiken, CSV.",
+      "note": "",
+      "domain": "horbuchvergleich.de",
+      "created": "2026-12-08T16:02:19.340Z",
+      "tags": [
+        "Podcast",
+        "Medienwandel"
+      ]
+    },
+    {
       "title": "AI content inflation",
       "link": "https://www.ystrickler.com/ai-content-inflation/",
       "excerpt": "We're in the midst of a content inflation epidemic. \n\nMore and more content, more and more things, more and more to sift through in every digital arena. \n\nAt its root, this is about market forces. The platforms reward us for publishing more. AI lets us produce as much as we want. Put them together and we'll soon discover that we can say everything there is to say, but no one wants to hear it anymore.\n\nThe forces behind these platforms are the same forces behind AI. They’re willing to destroy the",
       "note": "",
       "domain": "ystrickler.com",
       "created": "2026-12-08T14:10:52.249Z",
-      "tags": []
+      "tags": [
+        "KI",
+        "Medienwandel"
+      ]
     },
     {
       "title": "Your 2027 social mantra: Relevance beats reach",
@@ -16,7 +78,9 @@
       "note": "",
       "domain": "socialmediatoday.com",
       "created": "2026-12-08T14:07:18.826Z",
-      "tags": []
+      "tags": [
+        "Strategie"
+      ]
     },
     {
       "title": "'Don't scroll, swipe!' says start-up with mobile platform to rival social",
@@ -25,7 +89,9 @@
       "note": "",
       "domain": "pressgazette.co.uk",
       "created": "2026-12-08T14:06:18.672Z",
-      "tags": []
+      "tags": [
+        "Medienwandel"
+      ]
     },
     {
       "title": "WTF is ‘Meta Zero’?",
@@ -34,7 +100,9 @@
       "note": "",
       "domain": "digiday.com",
       "created": "2026-12-08T14:05:46.219Z",
-      "tags": []
+      "tags": [
+        "Medienwandel"
+      ]
     },
     {
       "title": "UK social media ban for under-16s to start on 26 May",
@@ -43,7 +111,9 @@
       "note": "",
       "domain": "bbc.com",
       "created": "2026-12-08T14:05:15.943Z",
-      "tags": []
+      "tags": [
+        "Regulierung"
+      ]
     },
     {
       "title": "Suno wants to redefine what counts as AI-generated music with new label | TechCrunch",
@@ -52,7 +122,9 @@
       "note": "",
       "domain": "techcrunch.com",
       "created": "2026-12-08T14:05:07.677Z",
-      "tags": []
+      "tags": [
+        "KI"
+      ]
     },
     {
       "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
@@ -61,7 +133,10 @@
       "note": "",
       "domain": "pewresearch.org",
       "created": "2026-12-08T14:04:00.683Z",
-      "tags": []
+      "tags": [
+        "Medienwandel",
+        "Studie"
+      ]
     },
     {
       "title": "Kurzgesagt zum Eintrag im Stil anwenden-Dropdown degradiert",
@@ -88,7 +163,10 @@
       "note": "",
       "domain": "zeit.de",
       "created": "2026-12-07T15:33:08.184Z",
-      "tags": []
+      "tags": [
+        "KI",
+        "Agenten"
+      ]
     },
     {
       "title": "The New York Times is buying Letterboxd for $330 million",
@@ -97,7 +175,9 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-07T13:38:00.000Z",
-      "tags": []
+      "tags": [
+        "Medienwandel"
+      ]
     },
     {
       "title": "KI &amp; Kryptografie: Mögliche Verschlüsselungskrise was Nutzer jetzt tun sollten",
@@ -106,7 +186,9 @@
       "note": "",
       "domain": "netzpolitik.org",
       "created": "2026-12-07T12:09:00.000Z",
-      "tags": []
+      "tags": [
+        "KI"
+      ]
     },
     {
       "title": "Encryption and AI Elliptic-Curve Cryptography NSA Nationalization",
@@ -115,7 +197,9 @@
       "note": "",
       "domain": "stratechery.com",
       "created": "2026-12-07T11:00:00.000Z",
-      "tags": []
+      "tags": [
+        "KI"
+      ]
     },
     {
       "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
@@ -124,7 +208,9 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-07T01:05:00.000Z",
-      "tags": []
+      "tags": [
+        "TikTok"
+      ]
     },
     {
       "title": "Apple could build an App Store for AI agents",
@@ -133,7 +219,10 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-06T19:11:00.000Z",
-      "tags": []
+      "tags": [
+        "KI",
+        "Agenten"
+      ]
     },
     {
       "title": "Yo one of the most pointless apps ever is back",
@@ -142,7 +231,9 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-05T20:55:00.000Z",
-      "tags": []
+      "tags": [
+        "Medienwandel"
+      ]
     },
     {
       "title": "Yo is back to remind us of a time when the internet was fun",
@@ -151,7 +242,9 @@
       "note": "",
       "domain": "techcrunch.com",
       "created": "2026-12-04T22:22:00.000Z",
-      "tags": []
+      "tags": [
+        "Medienwandel"
+      ]
     },
     {
       "title": "Jensen Huangs testimony has made Nvidias mess a lot bigger",
@@ -160,7 +253,9 @@
       "note": "",
       "domain": "techcrunch.com",
       "created": "2026-12-04T18:52:00.000Z",
-      "tags": []
+      "tags": [
+        "Regulierung"
+      ]
     },
     {
       "title": "Trump is flip-flopping on Jensen Huang or is he?",
@@ -169,7 +264,9 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-04T18:45:00.000Z",
-      "tags": []
+      "tags": [
+        "Regulierung"
+      ]
     },
     {
       "title": "Agent Questions",
@@ -178,7 +275,10 @@
       "note": "",
       "domain": "stratechery.com",
       "created": "2026-12-04T18:00:00.000Z",
-      "tags": []
+      "tags": [
+        "KI",
+        "Agenten"
+      ]
     },
     {
       "title": "Jensen Huangs Testimony Was an Embarrassment",
@@ -187,7 +287,9 @@
       "note": "",
       "domain": "wired.com",
       "created": "2026-12-04T16:00:00.000Z",
-      "tags": []
+      "tags": [
+        "Regulierung"
+      ]
     },
     {
       "title": "AI video can now reframe reality making it harder than ever to tell whats real",
@@ -196,7 +298,10 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-04T12:00:00.000Z",
-      "tags": []
+      "tags": [
+        "Medienwandel",
+        "KI"
+      ]
     },
     {
       "title": "Kids-Act-Verhandlungen: Irland will Sperrstunde im Netz einführen",
@@ -205,7 +310,9 @@
       "note": "",
       "domain": "netzpolitik.org",
       "created": "2026-12-04T11:22:00.000Z",
-      "tags": []
+      "tags": [
+        "Regulierung"
+      ]
     },
     {
       "title": "The AI content inflation epidemic is still just beginning",
@@ -214,7 +321,10 @@
       "note": "",
       "domain": "martinfehrensen.de",
       "created": "2026-12-04T00:00:00.000Z",
-      "tags": []
+      "tags": [
+        "Medienwandel",
+        "KI"
+      ]
     },
     {
       "title": "Silicon Valley is this your king?",
@@ -223,7 +333,10 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-03T23:15:00.000Z",
-      "tags": []
+      "tags": [
+        "Regulierung",
+        "Broligarchy"
+      ]
     },
     {
       "title": "Jensen Huangs Story Keeps Changing",
@@ -232,7 +345,9 @@
       "note": "",
       "domain": "wired.com",
       "created": "2026-12-03T22:13:00.000Z",
-      "tags": []
+      "tags": [
+        "Broligarchy"
+      ]
     },
     {
       "title": "9 big moments from Jensen Huangs hearing",
@@ -241,7 +356,9 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-03T21:47:00.000Z",
-      "tags": []
+      "tags": [
+        "Regulierung"
+      ]
     },
     {
       "title": "Jensen Huangs I Dont Recall Testimony",
@@ -250,7 +367,9 @@
       "note": "",
       "domain": "wired.com",
       "created": "2026-12-03T21:35:00.000Z",
-      "tags": []
+      "tags": [
+        "Regulierung"
+      ]
     },
     {
       "title": "The rest is chat: how we became obsessed with watching people talk",
@@ -270,7 +389,10 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-03T17:30:00.000Z",
-      "tags": []
+      "tags": [
+        "KI",
+        "LinkedIn"
+      ]
     },
     {
       "title": "Sexualisierte Deepfakes: Was die EU jetzt verbietet",
@@ -1331,51 +1453,6 @@
       "note": "",
       "domain": "newsletters.feedbinusercontent.com",
       "created": "2026-11-24T11:25:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "15 ways readers can support the indie web",
-      "link": "https://tracydurnell.com/2026/11/23/15-ways-readers-support-indie-web/",
-      "excerpt": "",
-      "note": "",
-      "domain": "tracydurnell.com",
-      "created": "2026-11-24T05:27:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Why Trump Put Jensen Huang Back in Charge at Nvidia",
-      "link": "https://www.nytimes.com/2026/11/23/podcasts/why-trump-put-jensen-huang-back-in-charge-at-nvidia.html",
-      "excerpt": "",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-11-24T01:33:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Google alternative Kagi launches an email service",
-      "link": "https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-24T00:02:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "With Jensen Huangs Return as C.E.O. Trump Effectively Overrode Nvidias Board",
-      "link": "https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html",
-      "excerpt": "With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-11-23T21:26:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Outrageous reckless wow: Heres what politicians are saying about Jensen Huangs return to Nvidia",
-      "link": "https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/",
-      "excerpt": "‘Outrageous,’ ‘reckless,’ ‘wow’: Here’s what politicians are saying about Jensen Huang’s return to Nvidia",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-23T19:31:00.000Z",
       "tags": []
     }
   ]
