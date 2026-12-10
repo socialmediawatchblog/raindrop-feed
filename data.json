@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "title": "Publishedt",
+      "link": "https://publishedt.app/",
+      "excerpt": "Publishedt posts each new item in your feed to Mastodon, Bluesky, Discord, Telegram, Matrix, or your own site.",
+      "note": "",
+      "domain": "publishedt.app",
+      "created": "2026-12-09T22:05:12.993Z",
+      "tags": []
+    },
+    {
+      "title": "YouTube now shows different thumbnails to different people",
+      "link": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "excerpt": "YouTube is now rolling out dynamic thumbnails. Creators can upload up to three thumbnails for a video and YouTube will pick the best one for different audiences.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-09T19:47:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Netzneutralität: Wem es Digitalminister Wildberger recht machen möchte",
+      "link": "https://netzpolitik.org/2026/netzneutralitaet-wem-es-digitalminister-wildberger-recht-machen-moechte/",
+      "excerpt": "Die EU-Verhandlungen zum Digital Networks Act könnten eine Gelegenheit bieten, die Netzneutralität aufzuweichen. Dabei geht es um Netzentgelte und Überholspuren. Ist die Sorge um das offene Internet berechtigt?",
+      "note": "",
+      "domain": "netzpolitik.org",
+      "created": "2026-12-09T18:16:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Google launches Gemini minis cute assistants like Dots and Muse meant to help you with work",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "excerpt": "Google has launched its own breed of cute little AI helpers.",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-09T14:30:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Year in Search 2026: Explore this years top trending searches.",
+      "link": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+      "excerpt": "Google's 2026 Year in Search reveals the top trending queries, from global sports moments to viral questions.",
+      "note": "",
+      "domain": "blog.google",
+      "created": "2026-12-09T08:01:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "How people searched in new ways in 2026",
+      "link": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+      "excerpt": "From longer follow-ups to visual searches and help getting things done, see how people used Google Search in 2026.",
+      "note": "",
+      "domain": "blog.google",
+      "created": "2026-12-09T08:01:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Vevo is shutting down in 2027",
+      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "excerpt": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-08T21:26:00.000Z",
+      "tags": []
+    },
+    {
       "title": "Google’s new Nano Banana 3 could be a Photoshop killer",
       "link": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
       "excerpt": "Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.",
@@ -1390,69 +1453,6 @@
       "note": "",
       "domain": "socialmediatoday.com",
       "created": "2026-11-24T19:02:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Jensen Huang Apologizes to Nvidia Employees Says He Is in Therapy",
-      "link": "https://www.nytimes.com/2026/11/24/technology/jensen-huang-apology-nvidia-ceo.html",
-      "excerpt": "Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-11-24T18:34:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Ive Been Under A Rock. Why Is TikTok A National Security Threat But Jensen Huang Is Fine?",
-      "link": "https://www.techdirt.com/2026/11/24/ive-been-under-a-rock-why-is-tiktok-a-national-security-threat-but-jensen-huang-is-fine/",
-      "excerpt": "I’ve Been Under A Rock. Why Is TikTok A National Security Threat, But Jensen Huang Is Fine?",
-      "note": "",
-      "domain": "techdirt.com",
-      "created": "2026-11-24T17:30:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-24T17:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-      "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-24T16:46:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "link": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-24T16:02:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "How People Inc moved beyond websites to embrace brand era",
-      "link": "https://pressgazette.co.uk/publishers/magazines/how-people-inc-moved-beyond-websites-to-embrace-brand-era/",
-      "excerpt": "How People Inc moved beyond websites to embrace ‘brand’ era",
-      "note": "",
-      "domain": "pressgazette.co.uk",
-      "created": "2026-11-24T12:15:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Beehiiv emerging media and the shadow of the VCs",
-      "link": "https://newsletters.feedbinusercontent.com/42e/42eb0befc64a4bc64838aa03a4abceb7585c7c56.html",
-      "excerpt": "Beehiiv, emerging media and the shadow of the VCs",
-      "note": "",
-      "domain": "newsletters.feedbinusercontent.com",
-      "created": "2026-11-24T11:25:00.000Z",
       "tags": []
     }
   ]
