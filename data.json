@@ -1,6 +1,55 @@
 {
   "items": [
     {
+      "title": "Meta Weighs Smartphone-Like Device as Muse AI Drives Hardware Strategy Shift",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+      "excerpt": "Meta Platforms Inc. is open to developing a smartphone-like device and is reviving previously shelved hardware projects as part of an overhaul centered on the Muse artificial intelligence agent.",
+      "note": "",
+      "domain": "bloomberg.com",
+      "created": "2026-12-10T08:15:05.863Z",
+      "tags": [
+        "Meta",
+        "KI"
+      ]
+    },
+    {
+      "title": "Social Media Study 2026: Trends, Real Data and Formats That Work | Metricool",
+      "link": "https://metricool.com/social-media-study/",
+      "excerpt": "Data from 39 million posts to discover how each platform is changing, and read insights and predictions from creators and industry professionals",
+      "note": "",
+      "domain": "metricool.com",
+      "created": "2026-12-10T07:35:16.765Z",
+      "tags": [
+        "Social Media",
+        "Studie"
+      ]
+    },
+    {
+      "title": "Inside the push to steer TikTok’s child privacy settlement money to Trump’s DC projects | CNN Politics",
+      "link": "https://edition.cnn.com/2026/12/09/politics/inside-tiktok-settlement-trump-arch-funding",
+      "excerpt": "The Justice Department’s $400 million settlement this summer with TikTok over its mishandling of children’s data was unusual enough to raise eyebrows, well before it was confirmed that the money was going to pay for a controversial arch President Donald Trump wanted to build in Washington, DC.",
+      "note": "",
+      "domain": "edition.cnn.com",
+      "created": "2026-12-10T07:02:50.150Z",
+      "tags": [
+        "Broligarchy",
+        "TikTok",
+        "Regulierung"
+      ]
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "excerpt": "A conversation with Jakub Pachocki about his big new idea for enforcing an AI slow down between rival labs—and why he thinks setting limits is so urgent.",
+      "note": "",
+      "domain": "technologyreview.com",
+      "created": "2026-12-10T06:56:14.995Z",
+      "tags": [
+        "KI",
+        "Regulierung"
+      ]
+    },
+    {
       "title": "Publishedt",
       "link": "https://publishedt.app/",
       "excerpt": "Publishedt posts each new item in your feed to Mastodon, Bluesky, Discord, Telegram, Matrix, or your own site.",
@@ -1417,42 +1466,6 @@
       "note": "",
       "domain": "techcrunch.com",
       "created": "2026-11-24T21:48:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Even the best AI agents struggle with everyday life",
-      "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-24T21:33:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "The Wall Street Journal joins a growing list of publishers disallowing bots by default",
-      "link": "https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default/",
-      "excerpt": "",
-      "note": "",
-      "domain": "niemanlab.org",
-      "created": "2026-11-24T19:27:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "The Economy Is a Hostage Situation",
-      "link": "https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-huang/689552/?gift=aQyUJR7AIw1mJWdQ6Ed6yMQrokNaYAmgr0aVusAzQCY&",
-      "excerpt": "‘The Economy Is a Hostage Situation’",
-      "note": "",
-      "domain": "theatlantic.com",
-      "created": "2026-11-24T19:16:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "YouTube enables custom Shorts thumbnails",
-      "link": "https://www.socialmediatoday.com/news/youtube-enables-custom-shorts-thumbnails/875687/",
-      "excerpt": "",
-      "note": "",
-      "domain": "socialmediatoday.com",
-      "created": "2026-11-24T19:02:00.000Z",
       "tags": []
     }
   ]
