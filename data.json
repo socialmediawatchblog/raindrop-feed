@@ -1,6 +1,99 @@
 {
   "items": [
     {
+      "title": "AI-Slop: »Das Ziel von Slopaganda ist selten nur Desinformation«",
+      "link": "https://www.zeit.de/feuilleton/2026-12/kuenstliche-intelligenz-ai-slop-internet-politik-roland-meyer?zeit_share=zeit_app_ios",
+      "excerpt": "Das Internet ist mittlerweile voll von KI-Müll. Politisch nutzt das vor allem reaktionären Kräften, sagt der Medienwissenschaftler Roland Meyer.",
+      "note": "",
+      "domain": "zeit.de",
+      "created": "2026-12-14T21:17:42.849Z",
+      "tags": []
+    },
+    {
+      "title": "Patreon Touts $13 Billion Paid to Creators to Date, CEO Says Company Is Cash-Flow Positive and in Good Financial Shape After Recent Layoffs",
+      "link": "https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/",
+      "excerpt": "Patreon, the monetization platform that hosts more than 300,000 creators, says it has paid out more than $13 billion to creators since it launched in 2013.",
+      "note": "",
+      "domain": "variety.com",
+      "created": "2026-12-14T20:23:36.425Z",
+      "tags": [
+        "Creator Economy",
+        "Medienwandel"
+      ]
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "excerpt": "OpenAI is launching Skydive, a new computer use interface for ChatGPT that the company says can complete complex tasks on your desktop in a “fraction of the time it would take a human.”",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-14T19:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Disney partners with TikTok to add curated fan-created TikTok videos to Disney's short-form feed Verts starting with the upcoming Avengers: Doomsday movie (Sarah Perez/TechCrunch)",
+      "link": "https://www.techmeme.com/261214/p43#a261214p43",
+      "excerpt": "By Sarah Perez / TechCrunch. View the full context on Techmeme.",
+      "note": "",
+      "domain": "techmeme.com",
+      "created": "2026-12-14T19:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "note": "",
+      "domain": "openai.com",
+      "created": "2026-12-14T18:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "excerpt": "Google is giving Gemini a big revamp that makes it look and work similarly to buzzy AI agents like Meta’s Muse.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-14T17:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Meet the new Gemini agent built to stay steps ahead",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "excerpt": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+      "note": "",
+      "domain": "blog.google",
+      "created": "2026-12-14T17:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "link": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "excerpt": "The company considered buying small book chains or private libraries and hiring an “army of contractors” to scan and destroy books in order to meet its insatiable demand for data, internal presentations show.",
+      "note": "",
+      "domain": "404media.co",
+      "created": "2026-12-14T15:51:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Kolumne: Das Altpapier am 14. Dezember 2026 Sagt Siegmund Cybertruck sagen wir Fotostrecke",
+      "link": "https://www.mdr.de/altpapier/das-altpapier-afd-berichterstattung-normalisierung-im-journalismus-100.html",
+      "excerpt": "Die Wahl des ersten rechtsextremen Ministerpräsidenten galt vielen Medien als eine historische Zäsur. Diverse Redaktionen machen aber direkt weiter wie vorher – und speisen ihn in ihre journalistischen Routinen ein wie jeden anderen neuen Regierungschef. Heute kommentiert Klaus Raab die Medienberichterstattung.",
+      "note": "",
+      "domain": "mdr.de",
+      "created": "2026-12-14T13:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Was das alte Internet zerstört hat und warum es besser war",
+      "link": "https://mkln.org/p/was-das-alte-internet-zerstoert-hat-und-warum-es-besser-war",
+      "excerpt": "Jeremy C. von Plain Meaning verortet das Ende des alten, freien Internets in Gesetzgebung und Filtertechnologie. Im Etablieren des Anti-Browsing, sozusagen.",
+      "note": "",
+      "domain": "mkln.org",
+      "created": "2026-12-14T07:03:00.000Z",
+      "tags": []
+    },
+    {
       "title": "Kolumne: Das Altpapier am 10. Dezember 2026 – Auseinandergelebt?",
       "link": "https://www.mdr.de/altpapier/das-altpapier-newsletter-boom-ende-beziehungen-zu-medieninhalten-100.html",
       "excerpt": "Geht’s jetzt auch dem Newsletter an den Kragen? Und wenn schon. Die eigentliche Frage ist doch eine ganz andere. Heute kommentiert Ralf Heimann die Medienberichterstattung.",
@@ -16,6 +109,114 @@
       "note": "",
       "domain": "blaupause.community",
       "created": "2026-12-14T06:49:35.211Z",
+      "tags": []
+    },
+    {
+      "title": "TikTok releases 2027 trends forecast",
+      "link": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/",
+      "excerpt": "The platform examined nine recent cultural shifts and showcased how marketers can use these themes to connect with users next year.",
+      "note": "",
+      "domain": "socialmediatoday.com",
+      "created": "2026-12-14T00:30:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Muse is failing to hold user attention",
+      "link": "https://www.socialmediatoday.com/news/muse-is-failing-to-hold-user-attention/877174/",
+      "excerpt": "Usage of Meta’s artificial intelligence agent drops off for most people three weeks after downloading the app, according to new data from Sensor Tower.",
+      "note": "",
+      "domain": "socialmediatoday.com",
+      "created": "2026-12-13T23:23:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Introducing GPT6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "note": "",
+      "domain": "openai.com",
+      "created": "2026-12-11T19:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Apple Apps and AI",
+      "link": "https://stratechery.com/2026/apple-apps-and-ai/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IkxzanFRcEhoMUJUdmU0djJQUUVuejIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8yMDI2L2FwcGxlLWFwcHMtYW5kLWFpLyJdfSwiZXhwIjoxNzk5ODQxNzk3LCJpYXQiOjE3OTcyNDk3OTcsImlzcyI6Imh0dHBzOi8vYXBwLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIHBvZGNhc3QgcnNzIiwic3ViIjoiMjEwZDM1N2EtMTQ2NS00NjhkLWExYTUtZjg3ZjBiYmQ4Yzc1IiwidXNlIjoiYWNjZXNzIn0.txvs8zO3-w10NoDKbEfcJes3IXSWdU9lpe9F7Dz4qWcR3t2MWQNPX34U7cBTqcMloBpa3ozj_X0DW5cmQiXB6Q",
+      "excerpt": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+      "note": "",
+      "domain": "stratechery.com",
+      "created": "2026-12-11T18:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Podcast: The New Apple Watch Will Record Everyone All the Time",
+      "link": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
+      "excerpt": "Apple's new AI features; the AI agents desperate for work; and why SlutWalk was canceled.",
+      "note": "",
+      "domain": "404media.co",
+      "created": "2026-12-11T14:56:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "YouTube tests conversational AI editing tools",
+      "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
+      "excerpt": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
+      "note": "",
+      "domain": "socialmediatoday.com",
+      "created": "2026-12-10T21:38:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Googles new Gemini transcription models are built right into the app",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "excerpt": "Google is launching two new AI models for audio transcription, Gemini Transcribe Live 1 and Gemini Transcribe 1, and they’ll be available to use inside the Gemini app.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-10T19:29:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "TIME's Person of the Year Is a Piracy Kingpin",
+      "link": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+      "excerpt": "At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.",
+      "note": "",
+      "domain": "404media.co",
+      "created": "2026-12-10T18:56:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "YouTube launches dynamic thumbnails",
+      "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
+      "excerpt": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
+      "note": "",
+      "domain": "socialmediatoday.com",
+      "created": "2026-12-10T18:53:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll",
+      "link": "https://www.404media.co/perfect-intelligent-media/",
+      "excerpt": "Perfect's 'Intelligent Media' an infinite scroll of personalized AI content that changes while you watch and react to it, is a walled garden for your own mind.",
+      "note": "",
+      "domain": "404media.co",
+      "created": "2026-12-10T18:25:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Instagram Launches a Real-Time Microdrama Celebrating the Connections Behind Creative Collaboration",
+      "link": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+      "excerpt": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances.",
+      "note": "",
+      "domain": "about.fb.com",
+      "created": "2026-12-10T13:03:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "An Interview With Mark Gurman About Covering Apples Past and Future",
+      "link": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IkxzanFRcEhoMUJUdmU0djJQUUVuejIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8yMDI2L2FuLWludGVydmlldy13aXRoLW1hcmstZ3VybWFuLWFib3V0LWNvdmVyaW5nLWFwcGxlcy1wYXN0LWFuZC1mdXR1cmUvIl19LCJleHAiOjE3OTk4NDE3OTcsImlhdCI6MTc5NzI0OTc5NywiaXNzIjoiaHR0cHM6Ly9hcHAucGFzc3BvcnQub25saW5lL29hdXRoIiwic2NvcGUiOiJmZWVkOnJlYWQgYXJ0aWNsZTpyZWFkIGFzc2V0OnJlYWQgY2F0ZWdvcnk6cmVhZCBlbnRpdGxlbWVudHMgcG9kY2FzdCByc3MiLCJzdWIiOiIyMTBkMzU3YS0xNDY1LTQ2OGQtYTFhNS1mODdmMGJiZDhjNzUiLCJ1c2UiOiJhY2Nlc3MifQ.Bvg3aDOBiOYzg-MUDkaEzmsyqjdnT4_atrHqlDvTE6DYEhY0ErA5VwvqUTkNd83Mo8g_65uwrw2VXAC7kN330Q",
+      "excerpt": "An interview with Mark Gurman about covering Apple, the company’s risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in fro…",
+      "note": "",
+      "domain": "stratechery.com",
+      "created": "2026-12-10T11:00:00.000Z",
       "tags": []
     },
     {
@@ -1268,204 +1469,6 @@
       "note": "",
       "domain": "cardcatalogforlife.substack.com",
       "created": "2026-11-27T12:29:09.690Z",
-      "tags": []
-    },
-    {
-      "title": "Why Some A.I. Evangelists Arent Bothered by the Potential for Human Extinction",
-      "link": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
-      "excerpt": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-11-27T10:01:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Turn artifacts into Mac and Windows apps",
-      "link": "https://claude.com/de/resources/articles/install-as-app",
-      "excerpt": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
-      "note": "",
-      "domain": "claude.com",
-      "created": "2026-11-27T08:57:45.919Z",
-      "tags": []
-    },
-    {
-      "title": "How Meta is using Instagram to get an ad boost from its Muse personal AI agent",
-      "link": "https://www.cnbc.com/2026/11/24/meta-instagram-muse-ad-revenue.html",
-      "excerpt": "Meta doesn't serve ads in its Muse personal agent, but the tool is already boosting the company's ad business, a senior executive told CNBC.",
-      "note": "",
-      "domain": "cnbc.com",
-      "created": "2026-11-27T08:55:20.007Z",
-      "tags": []
-    },
-    {
-      "title": "A Closer Look at Claude’s Mac “Apps”",
-      "link": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
-      "excerpt": "Yesterday, Anthropic announced a major new feature for artifacts, now available in beta for Mac and Windows: the ability for users to turn artifacts into “apps” they can install on their computers. From the company’s blog: Starting today, you can use Claude artifacts to create, run, and share desktop apps. The \"Install as app\" feature",
-      "note": "",
-      "domain": "macstories.net",
-      "created": "2026-11-27T08:53:03.653Z",
-      "tags": []
-    },
-    {
-      "title": "Moxie Marlinspike on Cryptography, Privacy, and Mass Surveillance (Ep. 297)",
-      "link": "https://conversationswithtyler.com/episodes/moxie-marlinspike/",
-      "excerpt": "Signal’s creator on near-death sailing, hitchhiking across America, and why he isn’t sure anyone knows if AI can break cryptography.",
-      "note": "",
-      "domain": "conversationswithtyler.com",
-      "created": "2026-11-27T08:48:14.887Z",
-      "tags": []
-    },
-    {
-      "title": "X finally gets parental controls after 20 years",
-      "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-26T19:31:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Publishers need to fight back following launch of Muse and Dots",
-      "link": "https://pressgazette.co.uk/comment-analysis/publishers-need-to-fight-back-following-launch-of-muse-and-dots/",
-      "excerpt": "",
-      "note": "",
-      "domain": "pressgazette.co.uk",
-      "created": "2026-11-26T12:40:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "All the Worst Government GTA Memes from Around the World",
-      "link": "https://www.404media.co/all-the-worst-government-gta-memes-from-around-the-world/",
-      "excerpt": "",
-      "note": "",
-      "domain": "404media.co",
-      "created": "2026-11-26T12:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Row over influencers at Number 10 comes as publishers embrace social video",
-      "link": "https://pressgazette.co.uk/social_media/row-over-influencers-at-number-10-comes-as-publishers-embrace-social-video/",
-      "excerpt": "",
-      "note": "",
-      "domain": "pressgazette.co.uk",
-      "created": "2026-11-26T11:23:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Meta Refused to Share Muse for Testing UK Financial Watchdog Complains",
-      "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-      "excerpt": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "note": "",
-      "domain": "wired.com",
-      "created": "2026-11-26T10:51:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "X is finally getting its first parental controls",
-      "link": "https://www.theverge.com/news/1043078/x-parental-controls-features",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-26T10:45:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Trump Wanted Jensen Huang Back. Now the President Is Alone in Washington",
-      "link": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
-      "excerpt": "‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’",
-      "note": "",
-      "domain": "cnbc.com",
-      "created": "2026-11-25T22:31:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "WhatsApps new scheduled messages let you choose the right time to send",
-      "link": "https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages",
-      "excerpt": "WhatsApp’s new scheduled messages let you choose the right time to send",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-25T20:31:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Anthropics Dario Amodei calls accusations of surrendering human control to AI absurd",
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "excerpt": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-25T19:44:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "1Password breach leaked customer names and emails but not passwords",
-      "link": "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
-      "excerpt": "1Password breach leaked customer names and emails, but not passwords",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-25T19:10:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Character.AIs plan to auction off users private chats challenged by state AGs",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "excerpt": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-25T17:35:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Xs latest update for creators focuses on vertical video",
-      "link": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
-      "excerpt": "X’s latest update for creators focuses on vertical video",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-25T17:28:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-25T14:12:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Kolumne: Das Altpapier am 25. November 2026 – Kommt die EU-Digitalsteuer?",
-      "link": "https://www.mdr.de/altpapier/das-altpapier-eu-plattform-soli-digitalsteuer-100.html",
-      "excerpt": "Die Idee eines \"Plattform-Soli\" geistert seit anderthalb Jahren durch Berlin. Jetzt könnte die EU darauf zurückgreifen, um Kompromisse zwischen Landwirtschaft und Raumfahrt zu finanzieren. Außerdem: Wolfram Weimers neuer Tiktok-Plan. Heute kommentiert Christian Bartels die Medienberichterstattung.",
-      "note": "",
-      "domain": "mdr.de",
-      "created": "2026-11-25T12:31:53.249Z",
-      "tags": []
-    },
-    {
-      "title": "Trump und Huang: Die Tech-Oligarchie ist außer Kontrolle",
-      "link": "https://netzpolitik.org/2026/trump-und-huang-die-tech-oligarchie-ist-ausser-kontrolle/",
-      "excerpt": "",
-      "note": "",
-      "domain": "netzpolitik.org",
-      "created": "2026-11-25T12:01:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Microsoft declares Code Red after huge Outlook outage",
-      "link": "https://www.theverge.com/news/1042025/microsoft-code-red-outlook-outage",
-      "excerpt": "Microsoft declares ‘Code Red’ after huge Outlook outage",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-25T11:12:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "JANONISMO - Google Drive",
-      "link": "https://drive.google.com/drive/folders/1pnjYduytGSPTioRcnA_Ni2X5Tr1wk1HB",
-      "excerpt": "",
-      "note": "",
-      "domain": "drive.google.com",
-      "created": "2026-11-25T09:52:39.001Z",
       "tags": []
     }
   ]
