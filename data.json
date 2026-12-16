@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "title": "Social-Media-Verbot: »Australiens Gesetz hat das Denken weltweit verändert«",
+      "link": "https://www.zeit.de/bildung/2026-12/social-media-verbot-australien-jugend-gesundheit?zeit_share=zeit_app_ios",
+      "excerpt": "Wie läuft das TikTok-Verbot für Jugendliche in Australien? Susan Sawyer begleitet die Umsetzung. Die Ergebnisse nach einem Jahr sind mies – und machen trotzdem Hoffnung.",
+      "note": "",
+      "domain": "zeit.de",
+      "created": "2026-12-16T22:05:51.687Z",
+      "tags": []
+    },
+    {
+      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation. - The Open Intelligence Foundation",
+      "link": "https://openintelligence.foundation/protect-open-models/",
+      "excerpt": "",
+      "note": "",
+      "domain": "openintelligence.foundation",
+      "created": "2026-12-16T21:46:08.871Z",
+      "tags": []
+    },
+    {
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "excerpt": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "note": "",
+      "domain": "blog.cloudflare.com",
+      "created": "2026-12-16T21:45:18.698Z",
+      "tags": []
+    },
+    {
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "excerpt": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-16T20:40:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "OpenAI wants to move your mouse for you",
+      "link": "https://www.garbageday.email/p/open-ai-wants-to-move-your-mouse-for-you",
+      "excerpt": "Read to the end for the Pittsburgh Minion house",
+      "note": "",
+      "domain": "garbageday.email",
+      "created": "2026-12-16T20:18:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "You can talk to Muse on Metas AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "excerpt": "Meta is rolling out Muse on its AI smart glasses as an optional beta feature for users in the US.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-16T18:30:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Meta adds teen safety features including 15-minute break reminders after $18B settlement",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "excerpt": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-16T15:34:00.000Z",
+      "tags": []
+    },
+    {
       "title": "Bluesky gets an edit button",
       "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
       "excerpt": "Bluesky is officially testing a way to edit posts. The feature is now available in beta, and you can access it from Settings  Beta features.",
@@ -28,6 +91,15 @@
       "tags": []
     },
     {
+      "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook And Asking Our Peers to Join Us",
+      "link": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "excerpt": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook.",
+      "note": "",
+      "domain": "about.fb.com",
+      "created": "2026-12-16T13:30:00.000Z",
+      "tags": []
+    },
+    {
       "title": "Kolumne: Das Altpapier am 16. Dezember 2026 – Huch, GMX hat Meinungsmacht?",
       "link": "https://www.mdr.de/altpapier/das-altpapier-medienvielfaltsmonitor-landesmedienstalt-gmx-100.html",
       "excerpt": "Kürzlich kam der frische \"Medienvielfaltsmonitor\" raus. Am meisten Meinungsmacht besitzt in Deutschland weiterhin die ARD, stellt er fest. Einige kuriose Ergebnisse erstaunen, ein paar sehr große Namen fehlen allerdings komplett. Heute kommentiert Christian Bartels die Medienberichterstattung.",
@@ -37,12 +109,75 @@
       "tags": []
     },
     {
+      "title": "Lässt sich Muse sicher nutzen?",
+      "link": "https://digitalrechte.de/news/laesst-sich-muse-sicher-nutzen",
+      "excerpt": "Metas KI-Agent Muse soll lästige Aufgaben abnehmen. Dafür benötigt er Zugriff auf Apps und persönliche Daten. Wer Muse nutzen möchte, kann einige Einstellungen ändern.",
+      "note": "",
+      "domain": "digitalrechte.de",
+      "created": "2026-12-16T13:08:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "States sue OpenAI other AI firms alleging they launched dangerous technology",
+      "link": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+      "excerpt": "In sworn declarations, OpenAI employees claimed the company pushed to cut short safety tests before product releases.",
+      "note": "",
+      "domain": "washingtonpost.com",
+      "created": "2026-12-16T13:00:00.000Z",
+      "tags": []
+    },
+    {
       "title": "Als Journalismus verkleideter AI Slop aus Deutschland, Österreich und der Schweiz",
       "link": "https://blog.clickomania.ch/2026/12/15/ki-journalismus-the-intelligent-steirer-blatt-deutschetageszeitung-analyse/",
       "excerpt": "Es sieht aus wie Journa­li­smus, riecht aber komisch nach KI: Komplett künstlich ge­ne­rierte News­platt­formen wie «The Intel­li­gent», «Steirer Blatt», «Deutsche Tages­zei­tung» und «Neue Zür­cher Nachrichten» werfen die Frage auf: Sind «Pink Slime»-Platt­formen eine Gefahr für die öffent­liche Meinungs­bildung?",
       "note": "",
       "domain": "blog.clickomania.ch",
       "created": "2026-12-16T11:00:45.547Z",
+      "tags": []
+    },
+    {
+      "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+      "link": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+      "excerpt": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world.",
+      "note": "",
+      "domain": "about.fb.com",
+      "created": "2026-12-16T11:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Geminis computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "excerpt": "Google is making its computer use feature in the Gemini macOS app free and adding support for connecting more of Apple’s apps to the Gemini app.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-15T21:45:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Snapchat shares 2026 usage data",
+      "link": "https://www.socialmediatoday.com/news/snapchat-shares-2026-usage-data/885984/",
+      "excerpt": "The platform said audio calls and video calls were up year over year and that voice notes were also gaining traction.",
+      "note": "",
+      "domain": "socialmediatoday.com",
+      "created": "2026-12-15T21:37:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "AI is getting smarter and better at hiding what its up to",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "excerpt": "The AI safety research organization METR has published a new report, suggesting that an AI agent’s ability to conceal a side task improves as models become more advanced.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-15T19:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "The best of YouTube on TVs in 2026",
+      "link": "https://blog.youtube/news-and-events/best-youtube-on-tv-2026/",
+      "excerpt": "See how people watched YouTube on TV in 2026 — from 900 million hours of podcasts and 2 billion hours of Shorts to new interactive features like voice comments and Ask YouTube.",
+      "note": "",
+      "domain": "blog.youtube",
+      "created": "2026-12-15T16:00:00.000Z",
       "tags": []
     },
     {
@@ -88,6 +223,33 @@
       "note": "",
       "domain": "korabench.ai",
       "created": "2026-12-15T15:09:23.621Z",
+      "tags": []
+    },
+    {
+      "title": "Impact: Apple Delays AI Always Listening Features",
+      "link": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+      "excerpt": "Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.",
+      "note": "",
+      "domain": "404media.co",
+      "created": "2026-12-15T14:47:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "You can have power over AIs presence in your life",
+      "link": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
+      "excerpt": "A blog about making culture. Since 1999.",
+      "note": "",
+      "domain": "anildash.com",
+      "created": "2026-12-15T00:00:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "More users are posting personal updates on LinkedIn",
+      "link": "https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/",
+      "excerpt": "Announcements of births, deaths and marriages are up year over year, according to a Bright Data study shared by Business Insider.",
+      "note": "",
+      "domain": "socialmediatoday.com",
+      "created": "2026-12-14T23:10:00.000Z",
       "tags": []
     },
     {
@@ -1292,15 +1454,6 @@
       "tags": []
     },
     {
-      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-      "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-      "excerpt": "",
-      "note": "",
-      "domain": "wired.com",
-      "created": "2026-12-01T14:00:00.000Z",
-      "tags": []
-    },
-    {
       "title": "YouTube launches year-end recaps for videos and music",
       "link": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
       "excerpt": "",
@@ -1325,150 +1478,6 @@
       "note": "",
       "domain": "blog.youtube",
       "created": "2026-12-01T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Betrug in Youtube-Kommentaren: Das Netzwerk von Susanne Denby",
-      "link": "https://correctiv.org/faktencheck/hintergrund/2026/11/30/betrug-in-youtube-kommentaren-netzwerk-susanne-denby/",
-      "excerpt": "Mehr als hundert Youtube-Accounts werben in Kommentaren auf der Plattform für unseriöse Anlageberater. Wir dokumentieren, wie die Masche funktioniert.",
-      "note": "",
-      "domain": "correctiv.org",
-      "created": "2026-12-01T09:19:31.204Z",
-      "tags": []
-    },
-    {
-      "title": "Was 2026 ‘peak newsletter’?",
-      "link": "https://www.platformer.news/peak-newsletter-substack-beehiiv/",
-      "excerpt": "Not by most definitions — but maybe by the one that matters most",
-      "note": "",
-      "domain": "platformer.news",
-      "created": "2026-12-01T06:29:18.471Z",
-      "tags": []
-    },
-    {
-      "title": "Meta makes it easier to report illegal content, avoids EU tech fine",
-      "link": "https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/",
-      "excerpt": "Meta Platforms will make it easier for Facebook and Instagram users to report illegal content and also ​give users greater ability to challenge when their own content ‌is removed, EU tech regulators said on Monday, a move aimed at staving off a possible hefty fine.",
-      "note": "",
-      "domain": "reuters.com",
-      "created": "2026-12-01T06:07:51.107Z",
-      "tags": []
-    },
-    {
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "note": "",
-      "domain": "openai.com",
-      "created": "2026-12-01T06:06:49.670Z",
-      "tags": []
-    },
-    {
-      "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
-      "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2#top",
-      "excerpt": "Dario Amodei is the CEO of Anthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe.",
-      "note": "",
-      "domain": "darioamodei.com",
-      "created": "2026-12-01T06:03:47.221Z",
-      "tags": []
-    },
-    {
-      "title": "The AI-driven newsletter apocalypse is coming",
-      "link": "https://werd.io/the-ai-driven-newsletter-apocalypse-is-coming/",
-      "excerpt": "",
-      "note": "",
-      "domain": "werd.io",
-      "created": "2026-12-01T01:13:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "YouTube expands AI chatbot to livestreams",
-      "link": "https://www.socialmediatoday.com/news/youtube-expands-ai-chatbot-to-livestreams/875938/",
-      "excerpt": "",
-      "note": "",
-      "domain": "socialmediatoday.com",
-      "created": "2026-11-30T22:51:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "OpenAI echoes Anthropics call to pace AI minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "excerpt": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-30T21:17:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Anthropic CEO says Congress should act to slow down self-improving AI",
-      "link": "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
-      "excerpt": "",
-      "note": "",
-      "domain": "washingtonpost.com",
-      "created": "2026-11-30T20:30:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Silicon Valley doesn't care about email anymore",
-      "link": "https://www.garbageday.email/p/silicon-valley-doesn-t-care-about-email-anymore",
-      "excerpt": "",
-      "note": "",
-      "domain": "garbageday.email",
-      "created": "2026-11-30T19:57:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "I Read All 248 USAID Files. They Show An Agency Bending Over Backwards To Avoid Censorship.",
-      "link": "https://www.techdirt.com/2026/11/30/i-read-all-248-usaid-files-they-show-an-agency-bending-over-backwards-to-avoid-censorship/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techdirt.com",
-      "created": "2026-11-30T19:51:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "What this years Black Friday trends say about how people shop",
-      "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
-      "excerpt": "What this year’s Black Friday trends say about how people shop",
-      "note": "",
-      "domain": "blog.google",
-      "created": "2026-11-30T19:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Apple partnerships expand access to news content in Siri AI responses",
-      "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "excerpt": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
-      "note": "",
-      "domain": "apple.com",
-      "created": "2026-11-30T18:56:24.390Z",
-      "tags": []
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-30T15:59:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Most adults would rather quit social media than comply with digital ID age checks",
-      "link": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-30T15:57:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Reuters.com now has nearly 250000 paying readers",
-      "link": "https://pressgazette.co.uk/paywalls/reuters-com-now-has-nearly-250000-paying-readers/",
-      "excerpt": "Reuters.com now has nearly 250,000 paying readers",
-      "note": "",
-      "domain": "pressgazette.co.uk",
-      "created": "2026-11-30T15:21:00.000Z",
       "tags": []
     }
   ]
