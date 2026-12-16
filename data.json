@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "2026.50: Apple, Apps, and AI",
+      "link": "https://stratechery.com/2026/apple-apps-and-ai/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IkxzanFRcEhoMUJUdmU0djJQUUVuejIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8yMDI2L2FwcGxlLWFwcHMtYW5kLWFpLyJdfSwiZXhwIjoxNzk5OTQwMjc3LCJpYXQiOjE3OTczNDgyNzcsImlzcyI6Imh0dHBzOi8vYXBwLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIiwic3ViIjoiMjEwZDM1N2EtMTQ2NS00NjhkLWExYTUtZjg3ZjBiYmQ4Yzc1IiwidXNlIjoiYWNjZXNzIn0.R4rD2JntHLPOyBkh2lk7Sgca1IYaoCs90P05ZiUJd57yx1l31uaQsSVvROaGm1WoGDCgbOmu_A3vSfSuI0xxZg",
+      "excerpt": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+      "note": "",
+      "domain": "stratechery.com",
+      "created": "2026-12-15T15:24:44.767Z",
+      "tags": []
+    },
+    {
+      "title": "The first big social media ban isn't working",
+      "link": "https://www.platformer.news/australia-teen-social-media-ban-report/",
+      "excerpt": "Australia's move to remove teens from platforms resulted in more of them using social media than before",
+      "note": "",
+      "domain": "platformer.news",
+      "created": "2026-12-15T15:22:09.788Z",
+      "tags": []
+    },
+    {
+      "title": "YouTube Launches Audiobook Platform to Challenge Spotify, Amazon’s Audible",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
+      "excerpt": "Alphabet Inc.’s YouTube is formally entering the audiobook business in a bid to compete more directly with Spotify Technology SA and Amazon.com Inc.’s Audible.",
+      "note": "",
+      "domain": "bloomberg.com",
+      "created": "2026-12-15T15:21:26.752Z",
+      "tags": []
+    },
+    {
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits | TechCrunch",
+      "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "excerpt": "Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-15T15:21:05.930Z",
+      "tags": []
+    },
+    {
+      "title": "KORA Benchmark",
+      "link": "https://korabench.ai/?stream=top&lctg=699c0048d7e16bc9060117dc",
+      "excerpt": "The first independent, open-source benchmark designed to evaluate how AI models behave when interacting with children and teens.",
+      "note": "",
+      "domain": "korabench.ai",
+      "created": "2026-12-15T15:09:23.621Z",
+      "tags": []
+    },
+    {
       "title": "AI-Slop: »Das Ziel von Slopaganda ist selten nur Desinformation«",
       "link": "https://www.zeit.de/feuilleton/2026-12/kuenstliche-intelligenz-ai-slop-internet-politik-roland-meyer?zeit_share=zeit_app_ios",
       "excerpt": "Das Internet ist mittlerweile voll von KI-Müll. Politisch nutzt das vor allem reaktionären Kräften, sagt der Medienwissenschaftler Roland Meyer.",
@@ -1424,51 +1469,6 @@
       "note": "",
       "domain": "realvirtuality.info",
       "created": "2026-11-28T10:14:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Triggered tech leaders wanted Jensen Huang back. They called JD Vance.",
-      "link": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
-      "excerpt": "‘Triggered’ tech leaders wanted Jensen Huang back. They called JD Vance.",
-      "note": "",
-      "domain": "washingtonpost.com",
-      "created": "2026-11-28T10:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Meta Insiders Concerned Over A.I. Content Moderation Push",
-      "link": "https://pxlnv.com/linklog/meta-ai-moderation/",
-      "excerpt": "",
-      "note": "",
-      "domain": "pxlnv.com",
-      "created": "2026-11-28T04:34:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Pariser Manifest: Promi-Wissenschaftler schlagen Alarm gegen die Oligarchie",
-      "link": "https://netzpolitik.org/2026/pariser-manifest-promi-wissenschaftler-schlagen-alarm-gegen-die-oligarchie/",
-      "excerpt": "",
-      "note": "",
-      "domain": "netzpolitik.org",
-      "created": "2026-11-27T14:58:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "KI · Die letzte Erfindung der Menschheit?",
-      "link": "https://www.ardmediathek.de/video/ki-die-letzte-erfindung-der-menschheit/ki-die-letzte-erfindung-der-menschheit/br/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDA2NDE3QTA",
-      "excerpt": "Künstliche Intelligenz entwickelt sich in atemberaubendem Tempo. Gleichzeitig häufen sich Warnungen vor beunruhigenden Fähigkeiten und katastrophalen Risiken. Verlieren wir die Kontrolle?",
-      "note": "",
-      "domain": "ardmediathek.de",
-      "created": "2026-11-27T13:38:17.903Z",
-      "tags": []
-    },
-    {
-      "title": "Wikipedia Has Hidden Doors. Here’s Where They Lead.",
-      "link": "https://cardcatalogforlife.substack.com/p/wikipedia-has-hidden-doors-heres",
-      "excerpt": "50 tools for telling which Wikipedia pages to trust and unlocking the full encyclopedia.",
-      "note": "",
-      "domain": "cardcatalogforlife.substack.com",
-      "created": "2026-11-27T12:29:09.690Z",
       "tags": []
     }
   ]
