@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "Bluesky gets an edit button",
+      "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "excerpt": "Bluesky is officially testing a way to edit posts. The feature is now available in beta, and you can access it from Settings  Beta features.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-16T14:20:33.941Z",
+      "tags": []
+    },
+    {
+      "title": "OpenAI's Skydive feels like the future",
+      "link": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+      "excerpt": "PLUS: Gemini adds an agent",
+      "note": "",
+      "domain": "platformer.news",
+      "created": "2026-12-16T13:45:39.469Z",
+      "tags": []
+    },
+    {
+      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+      "link": "https://www.youtube.com/live/suIHOhNhgao?si=b1K88XPKH5r7mEQ6",
+      "excerpt": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
+      "note": "",
+      "domain": "youtube.com",
+      "created": "2026-12-16T13:35:12.582Z",
+      "tags": []
+    },
+    {
+      "title": "Kolumne: Das Altpapier am 16. Dezember 2026 – Huch, GMX hat Meinungsmacht?",
+      "link": "https://www.mdr.de/altpapier/das-altpapier-medienvielfaltsmonitor-landesmedienstalt-gmx-100.html",
+      "excerpt": "Kürzlich kam der frische \"Medienvielfaltsmonitor\" raus. Am meisten Meinungsmacht besitzt in Deutschland weiterhin die ARD, stellt er fest. Einige kuriose Ergebnisse erstaunen, ein paar sehr große Namen fehlen allerdings komplett. Heute kommentiert Christian Bartels die Medienberichterstattung.",
+      "note": "",
+      "domain": "mdr.de",
+      "created": "2026-12-16T13:08:03.552Z",
+      "tags": []
+    },
+    {
+      "title": "Als Journalismus verkleideter AI Slop aus Deutschland, Österreich und der Schweiz",
+      "link": "https://blog.clickomania.ch/2026/12/15/ki-journalismus-the-intelligent-steirer-blatt-deutschetageszeitung-analyse/",
+      "excerpt": "Es sieht aus wie Journa­li­smus, riecht aber komisch nach KI: Komplett künstlich ge­ne­rierte News­platt­formen wie «The Intel­li­gent», «Steirer Blatt», «Deutsche Tages­zei­tung» und «Neue Zür­cher Nachrichten» werfen die Frage auf: Sind «Pink Slime»-Platt­formen eine Gefahr für die öffent­liche Meinungs­bildung?",
+      "note": "",
+      "domain": "blog.clickomania.ch",
+      "created": "2026-12-16T11:00:45.547Z",
+      "tags": []
+    },
+    {
       "title": "2026.50: Apple, Apps, and AI",
       "link": "https://stratechery.com/2026/apple-apps-and-ai/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IkxzanFRcEhoMUJUdmU0djJQUUVuejIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8yMDI2L2FwcGxlLWFwcHMtYW5kLWFpLyJdfSwiZXhwIjoxNzk5OTQwMjc3LCJpYXQiOjE3OTczNDgyNzcsImlzcyI6Imh0dHBzOi8vYXBwLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIiwic3ViIjoiMjEwZDM1N2EtMTQ2NS00NjhkLWExYTUtZjg3ZjBiYmQ4Yzc1IiwidXNlIjoiYWNjZXNzIn0.R4rD2JntHLPOyBkh2lk7Sgca1IYaoCs90P05ZiUJd57yx1l31uaQsSVvROaGm1WoGDCgbOmu_A3vSfSuI0xxZg",
       "excerpt": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
@@ -1424,51 +1469,6 @@
       "note": "",
       "domain": "pressgazette.co.uk",
       "created": "2026-11-30T15:21:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
-      "link": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-11-30T14:36:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Snap plans European launch for AR Specs",
-      "link": "https://www.socialmediatoday.com/news/snap-plans-european-launch-for-ar-specs/875826/",
-      "excerpt": "",
-      "note": "",
-      "domain": "socialmediatoday.com",
-      "created": "2026-11-29T22:14:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Is the newsletter business slowing down?",
-      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-11-29T20:20:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Medien: Bundesregierung will KI-Anbieter zur Kasse bitten",
-      "link": "https://www.handelsblatt.com/politik/deutschland/medien-bundesregierung-will-ki-anbieter-zur-kasse-bitten/100273189.html",
-      "excerpt": "KI-Systeme erzeugen Texte, Musik und Videos, die mit den Werken von Kreativen konkurrieren. Die Bundesregierung will dafür eine Vergütung. Auch Medienunternehmen sollen besser geschützt werden.",
-      "note": "",
-      "domain": "handelsblatt.com",
-      "created": "2026-11-29T15:41:05.505Z",
-      "tags": []
-    },
-    {
-      "title": "Der große Podcastkater von 2026",
-      "link": "https://realvirtuality.info/2026/11/der-grose-podcastkater-von-2026/",
-      "excerpt": "",
-      "note": "",
-      "domain": "realvirtuality.info",
-      "created": "2026-11-28T10:14:00.000Z",
       "tags": []
     }
   ]
