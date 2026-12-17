@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "Make your own phone widgets with Claude",
+      "link": "https://claude.com/de/resources/articles/make-widgets",
+      "excerpt": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.",
+      "note": "",
+      "domain": "claude.com",
+      "created": "2026-12-17T07:16:19.226Z",
+      "tags": []
+    },
+    {
+      "title": "Perfect lands $70M seed to generate video in real time for each viewer",
+      "link": "https://dealroom.co/news/180515-perfect-lands-70m-seed-to-generate-video-in-real-time-for-each-viewer/",
+      "excerpt": "Perfect, a San Francisco startup building what it calls \"Intelligent Media,\" has raised $70 million in a seed round led by Index Ventures. Sequoia Capital, OpenAI Fund, Argo, Bain Capital Ventures, Positive Sum, Petra,…",
+      "note": "",
+      "domain": "dealroom.co",
+      "created": "2026-12-17T07:13:55.253Z",
+      "tags": []
+    },
+    {
+      "title": "OpenAI wants to move your mouse for you",
+      "link": "https://www.garbageday.email/p/open-ai-wants-to-move-your-mouse-for-you",
+      "excerpt": "Read to the end for the Pittsburgh Minion house",
+      "note": "",
+      "domain": "garbageday.email",
+      "created": "2026-12-17T07:11:24.193Z",
+      "tags": []
+    },
+    {
+      "title": "OpenAI Gains Website Access for ChatGPT AI Agents in Push for Mainstream Use",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+      "excerpt": "OpenAI said it’s been able to persuade more website owners to unblock its artificial intelligence assistant, a key development in its push to bring so-called AI agents into the mainstream.",
+      "note": "",
+      "domain": "bloomberg.com",
+      "created": "2026-12-17T06:15:19.712Z",
+      "tags": []
+    },
+    {
+      "title": "Do AI Companies Believe Their Own Warnings?",
+      "link": "https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/",
+      "excerpt": "A new lawsuit is putting Silicon Valley’s rhetoric to the test.",
+      "note": "",
+      "domain": "theatlantic.com",
+      "created": "2026-12-17T06:13:02.984Z",
+      "tags": []
+    },
+    {
       "title": "Social-Media-Verbot: »Australiens Gesetz hat das Denken weltweit verändert«",
       "link": "https://www.zeit.de/bildung/2026-12/social-media-verbot-australien-jugend-gesundheit?zeit_share=zeit_app_ios",
       "excerpt": "Wie läuft das TikTok-Verbot für Jugendliche in Australien? Susan Sawyer begleitet die Umsetzung. Die Ergebnisse nach einem Jahr sind mies – und machen trotzdem Hoffnung.",
@@ -34,15 +79,6 @@
       "note": "",
       "domain": "techcrunch.com",
       "created": "2026-12-16T20:40:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "OpenAI wants to move your mouse for you",
-      "link": "https://www.garbageday.email/p/open-ai-wants-to-move-your-mouse-for-you",
-      "excerpt": "Read to the end for the Pittsburgh Minion house",
-      "note": "",
-      "domain": "garbageday.email",
-      "created": "2026-12-16T20:18:00.000Z",
       "tags": []
     },
     {
@@ -1433,51 +1469,6 @@
       "note": "",
       "domain": "businessinsider.com",
       "created": "2026-12-01T15:16:04.937Z",
-      "tags": []
-    },
-    {
-      "title": "Leave Google Search alone!",
-      "link": "https://www.businessinsider.com/leave-google-search-alone-2026-11",
-      "excerpt": "Google's plans for Search involve giving you AI generated content based on your favorite creators. Ugh!",
-      "note": "",
-      "domain": "businessinsider.com",
-      "created": "2026-12-01T15:15:51.280Z",
-      "tags": []
-    },
-    {
-      "title": "New Ways to Find Start and Join Communities on Threads",
-      "link": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
-      "excerpt": "New Ways to Find, Start, and Join Communities on Threads",
-      "note": "",
-      "domain": "about.fb.com",
-      "created": "2026-12-01T15:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "YouTube launches year-end recaps for videos and music",
-      "link": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-12-01T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "YouTube Recap 2026 is here",
-      "link": "https://blog.youtube/news-and-events/youtube-recap-2026/",
-      "excerpt": "",
-      "note": "",
-      "domain": "blog.youtube",
-      "created": "2026-12-01T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "YouTube 2026 top creators songs podcasts and trending topics in the U.S.",
-      "link": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
-      "excerpt": "YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S.",
-      "note": "",
-      "domain": "blog.youtube",
-      "created": "2026-12-01T14:00:00.000Z",
       "tags": []
     }
   ]
