@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "title": "TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen",
+      "link": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html",
+      "excerpt": "Die EU-Kommission hat gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro verhängt. Die Social-Media-Plattform verstoße gegen das Gesetz über digitale Dienste, ihr süchtig machendes Design schade den Nutzern.",
+      "note": "",
+      "domain": "tagesschau.de",
+      "created": "2026-12-17T14:49:28.875Z",
+      "tags": []
+    },
+    {
       "title": "Make your own phone widgets with Claude",
       "link": "https://claude.com/de/resources/articles/make-widgets",
       "excerpt": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.",
@@ -1460,15 +1469,6 @@
       "note": "",
       "domain": "theverge.com",
       "created": "2026-12-01T15:21:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Inside Google’s plan to turn Search into a ‘personal knowledge agent’",
-      "link": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
-      "excerpt": "An internal Google roadmap shows the ultimate vision is to make Search an AI agent that takes actions for users.",
-      "note": "",
-      "domain": "businessinsider.com",
-      "created": "2026-12-01T15:16:04.937Z",
       "tags": []
     }
   ]
