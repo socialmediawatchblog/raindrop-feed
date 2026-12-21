@@ -1,6 +1,177 @@
 {
   "items": [
     {
+      "title": "Opinion | The Jagged Consequences of Artificial Intelligence",
+      "link": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "excerpt": "How can A.I. be advancing so fast and changing so little, all at once?",
+      "note": "",
+      "domain": "nytimes.com",
+      "created": "2026-12-21T09:14:33.828Z",
+      "tags": []
+    },
+    {
+      "title": "The internet failed as a social technology",
+      "link": "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology",
+      "excerpt": "We gave a voice to the voiceless, but we didn’t like what they had to say.",
+      "note": "",
+      "domain": "noahpinion.blog",
+      "created": "2026-12-21T09:14:00.686Z",
+      "tags": []
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "excerpt": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "note": "",
+      "domain": "blog.google",
+      "created": "2026-12-21T09:12:40.617Z",
+      "tags": []
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "excerpt": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "note": "",
+      "domain": "blog.google",
+      "created": "2026-12-21T09:12:30.273Z",
+      "tags": []
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "note": "",
+      "domain": "openai.com",
+      "created": "2026-12-21T09:11:54.458Z",
+      "tags": []
+    },
+    {
+      "title": "Tell Your Story With New Muse Image and Video Features",
+      "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "excerpt": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2.",
+      "note": "",
+      "domain": "about.fb.com",
+      "created": "2026-12-21T09:11:29.032Z",
+      "tags": []
+    },
+    {
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "link": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "excerpt": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure,",
+      "note": "",
+      "domain": "about.fb.com",
+      "created": "2026-12-21T09:11:15.638Z",
+      "tags": []
+    },
+    {
+      "title": "News industry trends for 2027: Top leaders share insights",
+      "link": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/",
+      "excerpt": "News industry trends for 2027: Top media leaders from UK and USA share their plans for the year ahead and successes from 2026.",
+      "note": "",
+      "domain": "pressgazette.co.uk",
+      "created": "2026-12-21T09:11:02.432Z",
+      "tags": []
+    },
+    {
+      "title": "YouTube's view count change is a reminder to ditch vanity metrics",
+      "link": "https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/",
+      "excerpt": "Earlier this year, YouTube changed how it counts views. CPMs dropped and the creator economy is still catching up.",
+      "note": "",
+      "domain": "digiday.com",
+      "created": "2026-12-21T09:09:09.672Z",
+      "tags": []
+    },
+    {
+      "title": "Meta's AI ambitions circle back to advertising",
+      "link": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "excerpt": "The company is taking a step toward turning Muse AI chats into fuel for its ad engine",
+      "note": "",
+      "domain": "axios.com",
+      "created": "2026-12-21T08:58:54.023Z",
+      "tags": []
+    },
+    {
+      "title": "Introducing Muse Video 2 and Muse Image 2. Major advances in longer and multi-turn generation and editing. Starting to roll out in Muse and the Meta API today.",
+      "link": "https://x.com/finkd/status/2133321305361613137?s=20",
+      "excerpt": "",
+      "note": "",
+      "domain": "x.com",
+      "created": "2026-12-21T08:56:55.849Z",
+      "tags": []
+    },
+    {
+      "title": "Bring Your Audio to Spotify and Listen Across All Your Devices — Spotify",
+      "link": "https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/",
+      "excerpt": "You already come to Spotify for millions of songs, podcasts, and audiobooks. But some of the music and audio that matters most to you isn’t in any catalog: the song you recorded with friends, the voice note you never want to lose, or the class notes you want to revisit. For years, millions of listeners...",
+      "note": "",
+      "domain": "newsroom.spotify.com",
+      "created": "2026-12-21T08:56:27.143Z",
+      "tags": []
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice | TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "excerpt": "Claude can also now live translate a conversation with another person",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-21T08:55:25.800Z",
+      "tags": []
+    },
+    {
+      "title": "Meta's Muse wants to be the voice of your app | TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "excerpt": "The same model powering Muse's voice interactions is now available to developers.",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-21T08:55:16.250Z",
+      "tags": []
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "excerpt": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "note": "",
+      "domain": "wired.com",
+      "created": "2026-12-21T08:52:02.786Z",
+      "tags": []
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "excerpt": "Signal’s president on the danger of agents, the race to post-quantum encryption, and why people are finally fed up with Big Tech.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-21T08:45:10.281Z",
+      "tags": []
+    },
+    {
+      "title": "The Snap Specs are a disaster",
+      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "excerpt": "Snap’s Specs are an ambitious set of smart glasses, using augmented reality displays. But their screen, battery, and user experience just don’t work very well.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-21T08:25:30.197Z",
+      "tags": []
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "excerpt": "Muse, Mythos, the Anthropic IPO, and Jensen Huang’s fall and comeback —the stories that defined AI in 2026.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-21T08:24:48.013Z",
+      "tags": []
+    },
+    {
+      "title": "1,9 Milliarden Euro Strafe für TikTok",
+      "link": "https://netzpolitik.org/2026/suechtig-machendes-design-19-milliarden-euro-strafe-fuer-tiktok/",
+      "excerpt": "Die chinesische Videoplattform TikTok fängt sich eine Milliardenstrafe ein. Der EU-Kommission zufolge führt das Design des Videodienstes zu einer übermäßigen und zwanghaften Nutzung. TikTok muss nun bis Mai 2027 einen Plan vorlegen, wie es sein Angebot überarbeiten will.",
+      "note": "",
+      "domain": "netzpolitik.org",
+      "created": "2026-12-21T08:24:08.532Z",
+      "tags": []
+    },
+    {
       "title": "Internet Friends",
       "link": "https://xkcd.com/3338/",
       "excerpt": "",
@@ -1284,191 +1455,6 @@
       "note": "",
       "domain": "404media.co",
       "created": "2026-12-02T13:51:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Nudifier-Verbot: Wie die EU sexualisierte Deepfakes eindämmen will",
-      "link": "https://netzpolitik.org/2026/nudifier-verbot-wie-die-eu-sexualisierte-deepfakes-eindaemmen-will/",
-      "excerpt": "Software, die Menschen mit ein paar Klicks nackt erscheinen lässt: Ab heute sind Generatoren für solche nicht-einvernehmliche Deepfakes in der EU verboten. Doch wer soll das Verbot durchsetzen und wie groß sind die Chancen auf Erfolg? Die wichtigsten Fragen und Antworten.",
-      "note": "",
-      "domain": "netzpolitik.org",
-      "created": "2026-12-02T13:14:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Google makes it easier to find your favorite websites in Search Discover and AI Mode",
-      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "excerpt": "Google is rolling out Search updates that surface more of your preferred websites and help publishers see how often they’re appearing in AI Search results.",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-02T12:27:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "KI im Journalismus: 7 Thesen aus der Chefredaktion der Rheinischen Post | Franziska Bluhm – Strategien für das digitale Zeitalter",
-      "link": "https://franziskabluhm.de/magazin/ki-im-journalismus-7-thesen-aus-der-chefredaktion-der-rheinischen-post/",
-      "excerpt": "Fit fürs digitale Zeitalter? Franziska Bluhm bietet Ihnen die Leistungen, die Sie brauchen: Beratung, Coaching, Workshop, Training, Vortrag. Vor Ort oder digital.",
-      "note": "",
-      "domain": "franziskabluhm.de",
-      "created": "2026-12-02T08:20:33.310Z",
-      "tags": [
-        "Journalismus",
-        "KI"
-      ]
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "note": "",
-      "domain": "openai.com",
-      "created": "2026-12-02T08:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Newsletters kept alive by death-of-newsletters discourse",
-      "link": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
-      "excerpt": "Over the holiday weekend, two stories about the newsletter economy sent media industry (mostly) men into a tailspin. On November 28, The Wall Street Journal declared that \"the newsletter boom is losing steam,\" citing declining open rates, Substack's reportedly slow revenue growth, and the rise of…",
-      "note": "",
-      "domain": "niemanlab.org",
-      "created": "2026-12-02T07:12:26.001Z",
-      "tags": [
-        "Newsletter",
-        "Medienwandel"
-      ]
-    },
-    {
-      "title": "Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
-      "excerpt": "New $299 gadget goes on sale via the Muse app, launches in stores Thursday.",
-      "note": "",
-      "domain": "bloomberg.com",
-      "created": "2026-12-02T07:08:33.398Z",
-      "tags": [
-        "Meta",
-        "KI",
-        "Agenten"
-      ]
-    },
-    {
-      "title": "OpenAIs Nonprofit Becomes Largest U.S. Charity With $167 Billion",
-      "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
-      "excerpt": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-12-02T01:45:00.000Z",
-      "tags": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Meta announces twelfth new app of 2026",
-      "link": "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/",
-      "excerpt": "",
-      "note": "",
-      "domain": "socialmediatoday.com",
-      "created": "2026-12-01T23:38:00.000Z",
-      "tags": [
-        "Meta"
-      ]
-    },
-    {
-      "title": "Meta announces 12th new app of 2026",
-      "link": "https://www.socialmediatoday.com/news/meta-announces-12th-new-app-of-2026/876094/",
-      "excerpt": "The latest addition will offer listings of local events, sourced from places including Instagram and Facebook.",
-      "note": "",
-      "domain": "socialmediatoday.com",
-      "created": "2026-12-01T23:38:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "excerpt": "",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-12-01T23:25:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
-      "link": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
-      "excerpt": "",
-      "note": "",
-      "domain": "nytimes.com",
-      "created": "2026-12-01T22:27:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Anthropic seemed poised to end privacy then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "excerpt": "Anthropic seemed poised to end privacy — then its research dropped",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-01T21:07:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Google reportedly plans to fundamentally shift Search with AI",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "excerpt": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-01T20:45:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Meta is launching a new app to help you find local events",
-      "link": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-01T20:18:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Lob und Dank an den Digital Independence Day meine Laudatio beim Grimme-Online-Award 2026",
-      "link": "https://www.dirkvongehlen.de/netz/lob-und-dank-an-den-digital-independence-day-meine-laudatio-beim-grimme-online-award-2026/?pk_campaign=feed&pk_kwd=lob-und-dank-an-den-digital-independence-day-meine-laudatio-beim-grimme-online-award-2026",
-      "excerpt": "Lob und Dank an den Digital Independence Day – meine Laudatio beim Grimme-Online-Award 2026",
-      "note": "",
-      "domain": "dirkvongehlen.de",
-      "created": "2026-12-01T19:25:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Muse Charm launches this week and its going on sale today",
-      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "excerpt": "Muse Charm launches this week, and it’s going on sale today",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-01T17:34:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Metas next social app IRL is designed to get people offline",
-      "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
-      "excerpt": "Meta’s next social app, IRL, is designed to get people offline",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-12-01T17:15:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Look back at your year with YouTube Recap",
-      "link": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
-      "excerpt": "",
-      "note": "",
-      "domain": "blog.google",
-      "created": "2026-12-01T17:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Threads will let you suggest and vote for new communities",
-      "link": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
-      "excerpt": "",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-01T16:10:00.000Z",
       "tags": []
     }
   ]
