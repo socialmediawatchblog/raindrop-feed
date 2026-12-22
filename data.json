@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "title": "How do we pace the AI frontier?",
+      "link": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
+      "excerpt": "Everyone from company CEOs to anti-AI advocates wants development to slow down. But what are the practical solutions for doing it?",
+      "note": "",
+      "domain": "transformernews.ai",
+      "created": "2026-12-22T20:34:59.534Z",
+      "tags": []
+    },
+    {
+      "title": "How to Add a Link to a LinkedIn Post: What 3M+ Posts Show",
+      "link": "https://buffer.com/resources/data-linkedin-links/",
+      "excerpt": "We compared 3M+ LinkedIn link posts with the same accounts' posts without links. Here's how much reach each way of adding a link cost.",
+      "note": "",
+      "domain": "buffer.com",
+      "created": "2026-12-22T20:30:18.856Z",
+      "tags": []
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "excerpt": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "note": "",
+      "domain": "anthropic.com",
+      "created": "2026-12-22T20:27:33.301Z",
+      "tags": []
+    },
+    {
       "title": "Kolumne: Das Altpapier am 22. Dezember 2026 – Es war ein Jahr des Creator-Journalismus",
       "link": "https://www.mdr.de/altpapier/das-altpapier-jahr-des-creator-journalismus-100.html",
       "excerpt": "Selbstvermarktungsmethoden der Influencer sind längst Teil des Journalismus geworden. Viele deutsche Medienhäuser bauen seit diesem Jahr nun verstärkt eigene Creator auf. Das ist nachvollziehbar – aber zweischneidig. Heute kommentiert Klaus Raab die Medienberichterstattung.",
@@ -10,12 +37,48 @@
       "tags": []
     },
     {
+      "title": "Meta Muses can now talk to each other",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "excerpt": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
+      "note": "",
+      "domain": "theverge.com",
+      "created": "2026-12-22T10:41:00.000Z",
+      "tags": []
+    },
+    {
       "title": "Medien im Umbruch: Was kommt 2027 auf uns zu?",
       "link": "https://www.ardsounds.de/episode/urn:ard:episode:408e26730adbbfa1/",
       "excerpt": "In dieser Spezialausgabe von BR24 Medien zum Jahreswechsel blicken Marie Müller und Johannes Leininger, beide aus dem BR24 Medienteam, auf die wichtigsten Entwicklungen des Jahres 2026 zurück und diskutieren, welche Weichen 2027 gestellt werden müssen. Im Mittelpunkt stehen die wachsende Macht von Big Tech und die Frage, wie KI den Journalismus verändert. Wie könnte die deutsche Medienlandschaft 2035 aussehen? Welche Folgen hat es, wenn Medienhäuser den direkten Zugang zu ihrem Publikum verlieren? Und was können Politik und Medienbranche dagegen tun? Es geht um Regulierung, Finanzierung, neue Kooperationen und konkrete Ideen, wie sich unabhängiger Journalismus auch in Zukunft behaupten kann - und sollte.Unsere Gesprächspartnerinnen und -partner für diese Spezialausgabe sind: - Medienwissenschaftlerin Prof. Dr. Ulrike Rohn von der Tallinn University in Estland und der Medienökonom Prof. Dr. Christiab Zabel von der TH Köln, die beiden Autoren der Studie \"Der deutsche Medienmarkt 2035\".- Mika Beuster, Bundesvorsitzender des Deutschen Journalisten-Verbands, der sich für eine konsequenteren und dringende Regulierung großer Tech-Konzerne zum Schutz des Journalismus ausspricht. - der BR-Journalist und Leiter des AI for Media Network, Bernd Oswald, der sich für eine stärkere Zusammenarbeit zwischen öffentlich-rechtlichen und privaten Medienhäusern beim Thema KI einsetzt.\n\n+++\n\nShownotes:\nZum Nachhören: BR24 Medien vom 13.09.2026: \"Wie viel Macht hat Big Tech über unsere Demokratie?\": https://www.ardsounds.de/episode/urn:ard:section:b4051a07def62e6b/Zum Nachhören: BR24 Medien vom 09.08.2026: \"'Grundfunk' statt Rundfunk: Kann die AfD den öffentlich-rechtlichen Rundfunk abschaffen?\": https://www.ardsounds.de/episode/urn:ard:episode:02af1b9e27537bfb/Zum Nachschauen: die 3Sat-Dokumentation \"Hurra, wir hacken die Tech-Konzerne\": https://www.3sat.de/gesellschaft/hurra-wir-hacken-die-tech-konzerneZum Nachlesen: die angesprochene Studie \"Der deutsche Medienmarkt 2035\": https://medienmaerkte2035.de/Zum Entdecken: das AI for Media Network: https://aiformedia.network/en/\n\n+++\n\nMedien verstehen, gestalten und sinnhaft nutzen - das bieten die BR Medienkompetenzprojekte: Fortbildungen, Workshops, Aktionstage und Unterrichtsmaterialien von Medienprofis des öffentlich-rechtlichen Rundfunks findet man immer hier: https://www.br.de/medienkompetenzprojekte/index.html",
       "note": "",
       "domain": "ardsounds.de",
       "created": "2026-12-22T07:56:05.103Z",
+      "tags": []
+    },
+    {
+      "title": "Es leckt",
+      "link": "https://bielinski.de/2026/12/es-leckt/",
+      "excerpt": "Das Internet wird zunehmend undichter. Bei mir vergeht gerade keine Woche ohne eine Mail von einem Dienstleister oder einer Plattform, dass meine Daten …",
+      "note": "",
+      "domain": "bielinski.de",
+      "created": "2026-12-21T16:52:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "AI agent Instinct now lets you browse Amazon but youll need to use Alexa to check out",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "excerpt": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "note": "",
+      "domain": "techcrunch.com",
+      "created": "2026-12-21T14:52:00.000Z",
+      "tags": []
+    },
+    {
+      "title": "Pervert Glasses Are Just the Start of the Wearable Surveillance Nightmare",
+      "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+      "excerpt": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
+      "note": "",
+      "domain": "wired.com",
+      "created": "2026-12-21T11:00:00.000Z",
       "tags": []
     },
     {
@@ -1386,75 +1449,6 @@
       "note": "",
       "domain": "techcrunch.com",
       "created": "2026-12-02T19:10:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster and can speak before you do",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "excerpt": "Google is rolling out its Gemini 4 Live model, which it says can respond three times faster than the previous generation.",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-02T19:01:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Roland Meyer (@bildoperationen.bsky.social)",
-      "link": "https://bsky.app/profile/bildoperationen.bsky.social/post/3n3og4ork5k2j",
-      "excerpt": "Oxford has named #Slopaganda the word of the year 2026. In my view, however, slopaganda is more than «low-quality propaganda produced using generative artificial intelligence and widely distributed online», as Oxford defines it. \n7 Theses on Slopaganda, a thread\nhttps://www.bbc.com/news/articles/c6rrgeevnw8lo",
-      "note": "",
-      "domain": "bsky.app",
-      "created": "2026-12-02T18:32:46.421Z",
-      "tags": [
-        "KI",
-        "Gesellschaft"
-      ]
-    },
-    {
-      "title": "'Slopaganda' named Oxford word of the year 2026",
-      "link": "https://www.bbc.com/news/articles/c6rrgeevnw8lo",
-      "excerpt": "It describes low quality propaganda produced using AI and distributed online, said Oxford University Press.",
-      "note": "",
-      "domain": "bbc.com",
-      "created": "2026-12-02T18:32:40.154Z",
-      "tags": [
-        "KI",
-        "Gesellschaft"
-      ]
-    },
-    {
-      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
-      "link": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
-      "excerpt": "Mastodon is rolling out its big 5.0 update, which introduces a visual refresh and a pop-out composer.",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-02T17:42:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Business Insider cuts one in four staff after 73% traffic plunge in five years",
-      "link": "https://pressgazette.co.uk/news/business-insider-cuts-one-in-four-staff-after-73-traffic-plunge/",
-      "excerpt": "Newsroom at Axel Springer-owned brand reorganising into two desks for \"depth\" and \"reach\".",
-      "note": "",
-      "domain": "pressgazette.co.uk",
-      "created": "2026-12-02T16:40:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Instagram bans unlabeled realistic AI content from recommendations",
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "excerpt": "Meta expands AI labeling requirements to photorealistic images, alongside blocking “unlabeled realistic AI content” from Instagram recommendations.",
-      "note": "",
-      "domain": "theverge.com",
-      "created": "2026-12-02T16:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "excerpt": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-12-02T16:00:00.000Z",
       "tags": []
     }
   ]
