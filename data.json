@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "title": "Selbstinszenierung im Journalismus: Nachwuchsjournalistin sucht Reichweite",
+      "link": "https://taz.de/Selbstinszenierung-im-Journalismus/!6240222/",
+      "excerpt": "Eine Journalistin postet ohne Konsens ein Bild aus einem OP-Saal. Über die Tücken einer Branche, in der je­de*r zur „Personal Brand“ werden soll.",
+      "note": "",
+      "domain": "taz.de",
+      "created": "2026-12-23T11:01:18.358Z",
+      "tags": []
+    },
+    {
       "title": "How do we pace the AI frontier?",
       "link": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
       "excerpt": "Everyone from company CEOs to anti-AI advocates wants development to slow down. But what are the practical solutions for doing it?",
@@ -1431,24 +1440,6 @@
       "note": "",
       "domain": "socialmediatoday.com",
       "created": "2026-12-02T23:33:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "An AI-generated internet is boring actually",
-      "link": "https://www.garbageday.email/p/an-ai-generated-internet-is-boring-actually",
-      "excerpt": "Read to the end for a very cute and nice video",
-      "note": "",
-      "domain": "garbageday.email",
-      "created": "2026-12-02T20:00:00.000Z",
-      "tags": []
-    },
-    {
-      "title": "Mastodon redesigns its app putting custom feeds in the spotlight",
-      "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-      "excerpt": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-      "note": "",
-      "domain": "techcrunch.com",
-      "created": "2026-12-02T19:10:00.000Z",
       "tags": []
     }
   ]
